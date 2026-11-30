@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  289,
+    "yama":  290,
     "sema":  "2026.11.27.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL289/IBY_ERP.exe",
-    "sha256":  "0c9e98ab9b2f8c9fa8544b54706ff654ad84cebdde18039e59676785d349b57b",
-    "boyut":  53155809,
-    "notlar":  "PL289: mobil sunucu 7/24 - Windows acilinca arka planda calisir, program kapaliyken de",
-    "tarih":  "2026-11-30 11:10"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL290/IBY_ERP.exe",
+    "sha256":  "01ea84ae1bfe20cc759e64f3d482abdca4f2ee684f5fab77bc30323181fe725f",
+    "boyut":  53155840,
+    "notlar":  "PL290: mobil 7/24 duzeltmeleri - gorev kontrolu, port tek basina, saat basi calisiyor kaydi",
+    "tarih":  "2026-11-30 11:45"
 }
