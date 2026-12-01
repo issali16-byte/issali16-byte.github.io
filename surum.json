@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  292,
+    "yama":  296,
     "sema":  "2026.11.30.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL292/IBY_ERP.exe",
-    "sha256":  "070bf1667e2c867f97b5fec10f9616321df9211a40aa99a84828395a7ca9f4fe",
-    "boyut":  53161420,
-    "notlar":  "PL292: sirket degistirdikten sonra baglanti kopunca secili sirkete donulur (yanlis sirkete kayit onlendi); vardiyali uretim bildiriminde ondalik payi",
-    "tarih":  "2026-11-30 15:38"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL296/IBY_ERP.exe",
+    "sha256":  "2ea55291afc47c115b7ebb32233e13aa8939c729020fc62699d30091f4af7ac3",
+    "boyut":  53166017,
+    "notlar":  "PL296: ay ortasi giris ve cikista bordro gunu dogru, cikanin son bordrosu ve izin ucreti; satinalma talebi tedarikcilere bolunebilir; fasondan donen mal kaliteden gecer",
+    "tarih":  "2026-12-01 09:03"
 }
