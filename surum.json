@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  308,
+    "yama":  309,
     "sema":  "2026.12.01.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL308/IBY_ERP.exe",
-    "sha256":  "39668c54643b128ea9bb943145d2b77fa5a8a8be6443abcd63273b4a59c9c252",
-    "boyut":  53310565,
-    "notlar":  "PL308: indirenlere ornek fabrika (IBY Otomotiv, son 3 ay dolu) - ilk kurulumda ikinci secenek, Yardim \u003e Ornek Fabrikayi Kur",
-    "tarih":  "2026-12-01 18:06"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL309/IBY_ERP.exe",
+    "sha256":  "986b54cb5da09de983ec25c3612b1f6316114fafd09f747895325bca22ad73d2",
+    "boyut":  51679110,
+    "notlar":  "Giriste sifreyi goster; lisans kimliginde O/0 karismasi duzeltildi",
+    "tarih":  "2026-12-01 20:51"
 }
