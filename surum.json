@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  303,
+    "yama":  305,
     "sema":  "2026.11.30.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL303/IBY_ERP.exe",
-    "sha256":  "8aeadfb32de0853749fa961911b36f4b0786fe7097f818c26cc9a3967fc85caf",
-    "boyut":  53170300,
-    "notlar":  "PL303: varyantli urunler ek modul oldu (kullanmayan sirketin menusunde gorunmez); ay basinda yevmiye, bordro ve KDV raporu gecen ayi acar",
-    "tarih":  "2026-12-01 12:10"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL305/IBY_ERP.exe",
+    "sha256":  "d2ae17a430f0088b9c1779ef624df51a80fa3cca2ed744d0e4cef174f1e26752",
+    "boyut":  53171514,
+    "notlar":  "PL305: raporlu ve ucretsiz izin gunleri bordrodan duser (SGK eksik gun); mizan yil basindan acilir",
+    "tarih":  "2026-12-01 14:20"
 }
