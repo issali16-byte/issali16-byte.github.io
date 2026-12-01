@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  310,
-    "sema":  "2026.12.01.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL310/IBY_ERP.exe",
-    "sha256":  "3d36770c81d9d794f9839a1e5e905b3e6aa7c3d9f13e400a19870b66cd8a4978",
-    "boyut":  51681834,
-    "notlar":  "Guncellemede arka planda takili kalmis IBY ERP sureci sorulup kapatilir",
-    "tarih":  "2026-12-01 21:22"
+    "yama":  312,
+    "sema":  "2026.12.01.3",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL312/IBY_ERP.exe",
+    "sha256":  "a41afdcda514af143935a38cbf566b7771e3aadb8c38ecd36de58f6b26108468",
+    "boyut":  51717447,
+    "notlar":  "API dokumani sayfasi; kullanici tanimli tablolar (Yonetim \u003e Kullanici Tanimli Tablolar)",
+    "tarih":  "2026-12-01 23:04"
 }
