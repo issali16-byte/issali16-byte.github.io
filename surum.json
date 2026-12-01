@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  301,
+    "yama":  303,
     "sema":  "2026.11.30.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL301/IBY_ERP.exe",
-    "sha256":  "b80c8968b771c23672eeef8a359268a77ba869f9e549300363501aa405f33414",
-    "boyut":  53169872,
-    "notlar":  "PL301: ana sayfa siradaki islerim kutulari kucultuldu, ekrani kaplamiyor",
-    "tarih":  "2026-12-01 10:43"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL303/IBY_ERP.exe",
+    "sha256":  "8aeadfb32de0853749fa961911b36f4b0786fe7097f818c26cc9a3967fc85caf",
+    "boyut":  53170300,
+    "notlar":  "PL303: varyantli urunler ek modul oldu (kullanmayan sirketin menusunde gorunmez); ay basinda yevmiye, bordro ve KDV raporu gecen ayi acar",
+    "tarih":  "2026-12-01 12:10"
 }
