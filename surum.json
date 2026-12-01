@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  300,
+    "yama":  301,
     "sema":  "2026.11.30.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL300/IBY_ERP.exe",
-    "sha256":  "57bf2bf577fafefacd20f703e30e7d9adc0cca5a4038d4ba9d985501c1d9a0f5",
-    "boyut":  53170369,
-    "notlar":  "PL300: alt is emri serbest stokla acilir; MRP talebi yukari yuvarlar; devir duran varlik acilis fisi; ana sayfa stok grafikleri ortalama maliyetle, ic transferler cikis sayilmaz",
-    "tarih":  "2026-12-01 09:52"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL301/IBY_ERP.exe",
+    "sha256":  "b80c8968b771c23672eeef8a359268a77ba869f9e549300363501aa405f33414",
+    "boyut":  53169872,
+    "notlar":  "PL301: ana sayfa siradaki islerim kutulari kucultuldu, ekrani kaplamiyor",
+    "tarih":  "2026-12-01 10:43"
 }
