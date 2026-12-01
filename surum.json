@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  306,
-    "sema":  "2026.12.01.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL306/IBY_ERP.exe",
-    "sha256":  "5844d734d1caa99c49e331b0051768bddb4536170818cf02913a484c002f474b",
-    "boyut":  53189548,
-    "notlar":  "PL306: dis sistem API - Yonetim \u003e API Anahtarlari; e-ticaret / baska program anahtarla urun, stok ve musteri okur",
-    "tarih":  "2026-12-01 16:22"
+    "yama":  307,
+    "sema":  "2026.12.01.2",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL307/IBY_ERP.exe",
+    "sha256":  "c6204cbcd1d549075763b9fdfd8cb148e1cfe289049a22034a74d08444954ea8",
+    "boyut":  53194154,
+    "notlar":  "PL307: dis sistem API ile e-ticaret siparisi programa duser; ayni siparis iki kez acilmaz, onay kurallari gecerli",
+    "tarih":  "2026-12-01 17:25"
 }
