@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IBY ERP API</title><style>
+:root { --lacivert: #1F4E79; --mavi: #2E6CB0; --zemin: #F5F8FC; --cizgi: #D6E4EE; --yazi: #1A2B3C; --gri: #5B6675; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; color: var(--yazi); background: #fff;
+       line-height: 1.55; font-size: 15px; }
+header { background: var(--lacivert); color: #fff; padding: 28px 16px; }
+header .kap, main { max-width: 980px; margin: 0 auto; }
+header h1 { margin: 0 0 6px; font-size: 26px; }
+header p { margin: 0; opacity: .85; }
+main { padding: 8px 16px 48px; }
+h2 { color: var(--lacivert); border-bottom: 2px solid var(--cizgi); padding-bottom: 6px; margin-top: 36px; }
+h3 { margin: 26px 0 8px; }
+code { background: var(--zemin); border: 1px solid var(--cizgi); border-radius: 4px; padding: 1px 5px; font-size: 13.5px; }
+pre { background: #10233A; color: #E6EEF7; border-radius: 8px; padding: 14px 16px; overflow-x: auto; font-size: 13px;
+      line-height: 1.45; }
+pre code { background: none; border: 0; padding: 0; color: inherit; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0 14px; font-size: 14px; }
+th, td { border: 1px solid var(--cizgi); padding: 6px 9px; text-align: left; vertical-align: top; }
+th { background: var(--zemin); }
+td:first-child { white-space: nowrap; font-family: Consolas, monospace; }
+.uc { display: inline-block; font-family: Consolas, monospace; font-weight: 700; padding: 2px 8px; border-radius: 4px;
+      color: #fff; background: var(--mavi); margin-right: 8px; }
+.uc.post { background: #1E7A46; }
+.not { background: #FFF8E5; border-left: 4px solid #E0A800; padding: 10px 14px; border-radius: 4px; margin: 12px 0; }
+.icindekiler a { color: var(--mavi); text-decoration: none; }
+nav.icindekiler { background: var(--zemin); border: 1px solid var(--cizgi); border-radius: 8px; padding: 10px 18px; margin-top: 18px; }
+nav.icindekiler ol { margin: 6px 0; padding-left: 20px; }
+footer { color: var(--gri); font-size: 13px; text-align: center; padding: 24px 16px; border-top: 1px solid var(--cizgi); }
+@media print { header { background: none; color: var(--yazi); } pre { white-space: pre-wrap; } }
+</style></head>
+<body>
+<header><div class="kap"><h1>IBY ERP API — v1</h1>
+<p>E-ticaret siteniz, pazaryeri aktarım programınız ya da kendi yazılımınız IBY ERP'den ürün, stok ve müşteri okuyabilir,
+satış siparişi gönderebilir.</p></div></header>
+<main>
+<nav class="icindekiler"><b>İçindekiler</b><ol>
+<li><a href="#baglanti">Bağlantı ve anahtar</a></li><li><a href="#kurallar">Genel kurallar ve hatalar</a></li>
+<li><a href="#urunler">Ürünler</a></li><li><a href="#stok">Stok</a></li><li><a href="#musteriler">Müşteriler</a></li>
+<li><a href="#siparis-yaz">Sipariş gönderme</a></li><li><a href="#siparis-oku">Sipariş durumu</a></li>
+<li><a href="#ornek-stok">Örnek: e-ticaret stok eşitleme</a></li><li><a href="#ornek-php">Örnek: PHP</a></li>
+</ol></nav>
+
+<h2 id="baglanti">1. Bağlantı ve anahtar</h2>
+<p><b>Adres:</b> <code>https://mobil.firmaniz.com/api/v1/…</code></p>
+<p>API, firmanın IBY ERP mobil sunucusu üzerinden çalışır (programda <i>Araçlar › 📱 Mobil Sunucu</i> açık ya da 7/24 görev
+kurulu olmalı). Dışarıdan erişim için firmanın <b>https</b> ile başlayan dış adresi kullanılır; şirket ağı içinden
+<code>http://&lt;sunucu-ip&gt;:8765</code> adresi de çalışır.</p>
+<p><b>Anahtar:</b> Firma yöneticisi programda <i>Yönetim › 🔑 API Anahtarları › ➕ Yeni Anahtar</i> ile sisteminiz için anahtar
+verir; anahtar <code>iby_</code> ile başlar ve yalnız oluşturulduğu anda gösterilir. Her istekte başlığa yazın:</p>
+<pre><code>X-API-Key: iby_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</code></pre>
+<p>Anahtarın yetkileri (kapsamlar) verilirken seçilir:</p>
+<table><tr><th>Kapsam</th><th>İzin</th></tr><tr><td>urun</td><td>Ürünler — kod, ad, birim, barkod, grup, satış fiyatı, KDV</td></tr><tr><td>stok</td><td>Stok — ürün başına toplam ve kullanılabilir miktar, depo kırılımı</td></tr><tr><td>musteri</td><td>Müşteriler — kod, unvan, vergi no, şehir, iletişim</td></tr><tr><td>siparis</td><td>Sipariş yazma — e-ticaret siparişi satış siparişi olarak girer (onay kuralları geçerli), durumu okunur</td></tr></table>
+<div class="not"><b>Güvenlik:</b> Anahtarı tarayıcıda çalışan koda (JavaScript) ya da herkese açık bir yere koymayın — yalnız
+sunucu tarafında saklayın. Her sisteme ayrı anahtar alın; sızdığından şüphelenirseniz firma anahtarı iptal edip yenisini
+verir. Anahtarla bilgi sorgusu: <code>GET https://mobil.firmaniz.com/api/v1/</code> → anahtarın adı, kapsamları ve adresler.</div>
+
+<h2 id="kurallar">2. Genel kurallar ve hatalar</h2>
+<ul>
+<li>Cevaplar UTF-8 JSON'dur. Hatalarda gövde <code>{"hata": "açıklama"}</code> olur.</li>
+<li>Listeler sayfalıdır: <code>?sayfa=1&amp;adet=100</code> (adet en çok 500). Cevapta
+<code>sayfa, adet, toplam, kayitlar</code> döner; <code>sayfa × adet ≥ toplam</code> olunca son sayfadasınız.</li>
+<li>Yalnız aktif ve satılan kalemler listelenir (hammadde, yarı mamul, sarf malzemesi görünmez).</li>
+<li>Fiyat ve tutarlar KDV hariç TL'dir; miktarlar ürünün temel birimindedir.</li>
+<li>Hatalı anahtarla art arda denemeler 10 dakika engellenir (429).</li>
+</ul>
+<table><tr><th>Kod</th><th>Anlamı</th></tr><tr><td>200</td><td>Başarılı</td></tr><tr><td>400</td><td>İstek hatalı — &#x27;hata&#x27; alanında ne olduğu yazar (ör. ürün bulunamadı, harici_no yok)</td></tr><tr><td>401</td><td>Anahtar yok, hatalı ya da iptal edilmiş</td></tr><tr><td>403</td><td>Anahtarın bu bilgiye yetkisi yok (ör. yalnız ürün yetkili anahtarla /stok)</td></tr><tr><td>404</td><td>Bilinmeyen adres ya da bu anahtarla gelmiş böyle bir sipariş yok</td></tr><tr><td>405</td><td>Okuma adresine POST gönderildi</td></tr><tr><td>429</td><td>Çok fazla hatalı anahtar denemesi — 10 dakika bekleyin</td></tr><tr><td>500</td><td>Sunucu hatası (veritabanına ulaşılamıyor olabilir) — biraz sonra yeniden deneyin</td></tr></table>
+
+<h2 id="urunler">3. Ürünler <small>(kapsam: urun)</small></h2>
+<p><span class="uc">GET</span><code>/api/v1/urunler</code> — parametreler: <code>sayfa</code>, <code>adet</code>,
+<code>kod</code> (tek ürün), <code>ara</code> (kod / ad / barkod içinde arar)</p>
+<table><tr><th>Alan</th><th>Açıklama</th></tr><tr><td>kod</td><td>Ürün kodu (IBY&#x27;deki stok kodu — eşleştirme anahtarı)</td></tr><tr><td>ad</td><td>Ürün adı</td></tr><tr><td>birim</td><td>Temel birim (Adet, Kg, Lt…)</td></tr><tr><td>barkod</td><td>Barkod (yoksa null)</td></tr><tr><td>grup</td><td>Ürün grubu (yoksa null)</td></tr><tr><td>marka</td><td>Marka (yoksa null)</td></tr><tr><td>satis_fiyati</td><td>Kart satış fiyatı, KDV hariç, TL</td></tr><tr><td>kdv_orani</td><td>KDV oranı (%)</td></tr></table>
+<pre><code>curl -H &quot;X-API-Key: iby_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX&quot; &quot;https://mobil.firmaniz.com/api/v1/urunler?sayfa=1&amp;adet=100&quot;
+curl -H &quot;X-API-Key: iby_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX&quot; &quot;https://mobil.firmaniz.com/api/v1/stok?kod=MT-1001&quot;
+curl -H &quot;X-API-Key: iby_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX&quot; &quot;https://mobil.firmaniz.com/api/v1/musteriler?ara=bursa&quot;</code></pre>
+<p>Örnek cevap:</p><pre><code>{
+  &quot;sayfa&quot;: 1, &quot;adet&quot;: 100, &quot;toplam&quot;: 248,
+  &quot;kayitlar&quot;: [
+    {&quot;kod&quot;: &quot;MT-1001&quot;, &quot;ad&quot;: &quot;Motor Takozu Ön&quot;, &quot;birim&quot;: &quot;Adet&quot;, &quot;barkod&quot;: &quot;8690000000017&quot;, &quot;grup&quot;: &quot;Takoz&quot;,
+     &quot;marka&quot;: null, &quot;satis_fiyati&quot;: 125.0, &quot;kdv_orani&quot;: 20.0}
+  ]
+}</code></pre>
+
+<h2 id="stok">4. Stok <small>(kapsam: stok)</small></h2>
+<p><span class="uc">GET</span><code>/api/v1/stok</code> — parametreler: <code>sayfa</code>, <code>adet</code>,
+<code>kod</code> (tek ürün + depo kırılımı)</p>
+<table><tr><th>Alan</th><th>Açıklama</th></tr><tr><td>kod</td><td>Ürün kodu</td></tr><tr><td>birim</td><td>Temel birim</td></tr><tr><td>toplam</td><td>Tüm depolardaki stok</td></tr><tr><td>kullanilabilir</td><td>Satılabilir stok: fasoncudaki ve sevkiyat deposundaki (yola çıkmak üzere olan) mal HARİÇ — e-ticarette bunu kullanın</td></tr><tr><td>depolar</td><td>Yalnız ?kod= ile tek ürün sorulunca: depo kırılımı (aşağıda)</td></tr></table>
+<p><code>depolar</code> satırı:</p><table><tr><th>Alan</th><th>Açıklama</th></tr><tr><td>depo_kodu</td><td>Depo kodu</td></tr><tr><td>depo</td><td>Depo adı</td></tr><tr><td>miktar</td><td>O depodaki miktar</td></tr><tr><td>kullanilabilir</td><td>true: satılabilir stoka girer, false: fason / sevkiyat deposu</td></tr></table>
+<p>Örnek cevap (<code>?kod=MT-1001</code>):</p><pre><code>{
+  &quot;sayfa&quot;: 1, &quot;adet&quot;: 100, &quot;toplam&quot;: 1,
+  &quot;kayitlar&quot;: [
+    {&quot;kod&quot;: &quot;MT-1001&quot;, &quot;birim&quot;: &quot;Adet&quot;, &quot;toplam&quot;: 340.0, &quot;kullanilabilir&quot;: 300.0,
+     &quot;depolar&quot;: [
+       {&quot;depo_kodu&quot;: &quot;ANA&quot;, &quot;depo&quot;: &quot;Ana Depo&quot;, &quot;miktar&quot;: 300.0, &quot;kullanilabilir&quot;: true},
+       {&quot;depo_kodu&quot;: &quot;SEVK&quot;, &quot;depo&quot;: &quot;Sevkiyat Deposu&quot;, &quot;miktar&quot;: 40.0, &quot;kullanilabilir&quot;: false}
+     ]}
+  ]
+}</code></pre>
+
+<h2 id="musteriler">5. Müşteriler <small>(kapsam: musteri)</small></h2>
+<p><span class="uc">GET</span><code>/api/v1/musteriler</code> — parametreler: <code>sayfa</code>, <code>adet</code>,
+<code>kod</code>, <code>ara</code> (kod / unvan / vergi no)</p>
+<table><tr><th>Alan</th><th>Açıklama</th></tr><tr><td>kod</td><td>Müşteri kodu (sipariş gönderirken musteri_kodu olarak kullanılabilir)</td></tr><tr><td>unvan</td><td>Unvan / ad soyad</td></tr><tr><td>vergi_no</td><td>Vergi no / TC kimlik no</td></tr><tr><td>vergi_dairesi</td><td>Vergi dairesi</td></tr><tr><td>sehir</td><td>Şehir</td></tr><tr><td>ulke</td><td>Ülke</td></tr><tr><td>telefon</td><td>Telefon</td></tr><tr><td>email</td><td>E-posta</td></tr><tr><td>para_birimi</td><td>Müşterinin para birimi (TRY, USD…)</td></tr></table>
+
+<h2 id="siparis-yaz">6. Sipariş gönderme <small>(kapsam: siparis)</small></h2>
+<p><span class="uc post">POST</span><code>/api/v1/siparisler</code> — gövde JSON (<code>Content-Type: application/json</code>).
+Sipariş IBY'de normal satış siparişi olarak açılır; firmanın onay kuralları geçerlidir (kural tutarsa
+<b>ONAY BEKLİYOR</b> olur — API kendi siparişini onaylayamaz). Siparişin notunda <i>API: &lt;anahtar adı&gt; · Harici no</i>
+yazar.</p>
+<table><tr><th>Alan</th><th>Durum</th><th>Açıklama</th></tr><tr><td>harici_no</td><td>zorunlu</td><td>Sizin sipariş numaranız (en çok 60 karakter). Aynı numara ikinci kez gelirse YENİ SİPARİŞ AÇILMAZ, ilk sipariş döner (&#x27;mukerrer&#x27;: true) — ağ hatasında güvenle yeniden gönderebilirsiniz.</td></tr><tr><td>musteri_kodu</td><td>biri zorunlu</td><td>IBY&#x27;deki müşteri kodu (bkz. /musteriler)</td></tr><tr><td>musteri</td><td>biri zorunlu</td><td>Müşteri kodu yoksa: {unvan*, vergi_no, email, telefon, sehir, adres, vergi_dairesi, yetkili}. Önce vergi no, sonra e-posta ile mevcut müşteri aranır; bulunamazsa yeni müşteri açılır (notunda &#x27;API ile açıldı&#x27;).</td></tr><tr><td>kalemler</td><td>zorunlu</td><td>En çok 200 satır: [{kod | barkod, miktar, birim_fiyat?, iskonto?}]. Fiyat gönderilmezse müşterinin fiyat listesi / kampanyası, yoksa kart fiyatı uygulanır (programdaki gibi). birim_fiyat KDV hariç TL, iskonto %.</td></tr><tr><td>teslim_tarihi</td><td>isteğe bağlı</td><td>YYYY-AA-GG (örn. 2026-12-05); GG.AA.YYYY de olur</td></tr><tr><td>teslim_adresi</td><td>isteğe bağlı</td><td>Kargo / teslim adresi</td></tr><tr><td>notlar</td><td>isteğe bağlı</td><td>Siparişin notuna eklenir</td></tr><tr><td>para_birimi</td><td>isteğe bağlı</td><td>Bu sürümde yalnız TRY</td></tr></table>
+<pre><code>curl -X POST &quot;https://mobil.firmaniz.com/api/v1/siparisler&quot; \
+     -H &quot;X-API-Key: iby_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX&quot; -H &quot;Content-Type: application/json; charset=utf-8&quot; \
+     -d &#x27;{&quot;harici_no&quot;: &quot;WEB-1001&quot;, &quot;musteri_kodu&quot;: &quot;M-0042&quot;,
+          &quot;kalemler&quot;: [{&quot;kod&quot;: &quot;MT-1001&quot;, &quot;miktar&quot;: 2}, {&quot;barkod&quot;: &quot;8690000000017&quot;, &quot;miktar&quot;: 1, &quot;birim_fiyat&quot;: 149.90}],
+          &quot;teslim_tarihi&quot;: &quot;2026-12-05&quot;, &quot;notlar&quot;: &quot;Kapıda teslim&quot;}&#x27;</code></pre>
+<p>Cevap (aynı biçim sipariş durumu sorgusunda da döner):</p>
+<table><tr><th>Alan</th><th>Açıklama</th></tr><tr><td>siparis_no</td><td>IBY sipariş no (SIP-YYYYAAGG-NNNN)</td></tr><tr><td>siparis_id</td><td>IBY iç kimlik</td></tr><tr><td>harici_no</td><td>Sizin gönderdiğiniz numara</td></tr><tr><td>durum</td><td>Sipariş durumu (aşağıdaki liste)</td></tr><tr><td>toplam</td><td>İskontolu toplam, KDV hariç, TL</td></tr><tr><td>tarih</td><td>Sipariş tarihi (YYYY-AA-GG)</td></tr><tr><td>musteri_kodu</td><td>Siparişin müşteri kodu</td></tr><tr><td>kalemler</td><td>Satırlar (aşağıda)</td></tr><tr><td>mukerrer</td><td>true: bu harici_no daha önce gelmişti, yeni sipariş açılmadı</td></tr></table>
+<p><code>kalemler</code> satırı:</p><table><tr><th>Alan</th><th>Açıklama</th></tr><tr><td>kod</td><td>Ürün kodu</td></tr><tr><td>miktar</td><td>Sipariş miktarı</td></tr><tr><td>teslim_edilen</td><td>Şimdiye kadar sevk edilen (irsaliyesi kesilen) miktar</td></tr><tr><td>birim_fiyat</td><td>Birim fiyat, KDV hariç</td></tr><tr><td>iskonto</td><td>İskonto %</td></tr></table>
+<pre><code>{
+  &quot;siparis_no&quot;: &quot;SIP-20261205-0007&quot;, &quot;siparis_id&quot;: 1532, &quot;harici_no&quot;: &quot;WEB-1001&quot;,
+  &quot;durum&quot;: &quot;YENİ&quot;, &quot;toplam&quot;: 399.9, &quot;tarih&quot;: &quot;2026-12-05&quot;, &quot;musteri_kodu&quot;: &quot;M-0042&quot;,
+  &quot;kalemler&quot;: [
+    {&quot;kod&quot;: &quot;MT-1001&quot;, &quot;miktar&quot;: 2.0, &quot;teslim_edilen&quot;: 0.0, &quot;birim_fiyat&quot;: 125.0, &quot;iskonto&quot;: 0.0},
+    {&quot;kod&quot;: &quot;RB-2002&quot;, &quot;miktar&quot;: 1.0, &quot;teslim_edilen&quot;: 0.0, &quot;birim_fiyat&quot;: 149.9, &quot;iskonto&quot;: 0.0}
+  ],
+  &quot;mukerrer&quot;: false
+}</code></pre>
+
+<h2 id="siparis-oku">7. Sipariş durumu <small>(kapsam: siparis)</small></h2>
+<p><span class="uc">GET</span><code>/api/v1/siparisler?harici_no=WEB-1001</code> ya da
+<code>?siparis_no=SIP-20261205-0007</code> — yalnız <b>bu anahtarla gönderilmiş</b> siparişler görünür (başka kanalın
+siparişi 404). Kalemlerdeki <code>teslim_edilen</code> irsaliye kesildikçe artar.</p>
+<table><tr><th>Durum</th><th>Anlamı</th></tr><tr><td>YENİ</td><td>Girildi, işlem bekliyor</td></tr><tr><td>ONAY BEKLİYOR</td><td>Firmanın onay kuralına takıldı (tutar / iskonto / kredi limiti); yönetici onaylayınca ilerler</td></tr><tr><td>REDDEDİLDİ</td><td>Yönetici onaylamadı</td></tr><tr><td>ONAYLANDI</td><td>Onaylandı</td></tr><tr><td>HAZIRLANIYOR</td><td>Depoda toplanıyor</td></tr><tr><td>KISMİ SEVK</td><td>Bir kısmı sevk edildi</td></tr><tr><td>SEVK EDİLDİ</td><td>Tamamı sevk edildi</td></tr><tr><td>TAMAMLANDI</td><td>Kapandı</td></tr><tr><td>İPTAL</td><td>İptal edildi</td></tr></table>
+
+<h2 id="ornek-stok">8. Örnek: e-ticaret stok eşitleme ve sipariş (Python)</h2>
+<pre><code># E-ticaret stok eşitleme örneği (Python 3 + requests). Ör. 15 dakikada bir zamanlanmış görevle çalıştırın.
+import requests
+
+ADRES = &quot;https://mobil.firmaniz.com/api/v1&quot;
+ANAHTAR = &quot;iby_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX&quot;          # anahtarı koda değil ortam değişkenine / gizli ayara koyun
+BASLIK = {&quot;X-API-Key&quot;: ANAHTAR}
+
+
+def iby_stoklari():
+    &quot;&quot;&quot;IBY&#x27;deki tüm satılabilir ürünlerin kullanılabilir stoğu: {ürün kodu: miktar}&quot;&quot;&quot;
+    stok, sayfa = {}, 1
+    while True:
+        r = requests.get(f&quot;{ADRES}/stok&quot;, headers=BASLIK, params={&quot;sayfa&quot;: sayfa, &quot;adet&quot;: 500}, timeout=30)
+        r.raise_for_status()
+        veri = r.json()
+        for k in veri[&quot;kayitlar&quot;]:
+            stok[k[&quot;kod&quot;]] = max(0, int(k[&quot;kullanilabilir&quot;]))      # satılabilir stok (fason / sevkiyattaki hariç)
+        if sayfa * veri[&quot;adet&quot;] &gt;= veri[&quot;toplam&quot;]:
+            return stok
+        sayfa += 1
+
+
+def site_stogunu_guncelle(urun_kodu, miktar):
+    &quot;&quot;&quot;Burayı kendi sitenizin / pazaryerinizin API&#x27;siyle doldurun (SKU = IBY ürün kodu).&quot;&quot;&quot;
+    print(urun_kodu, &quot;-&gt;&quot;, miktar)
+
+
+for kod, miktar in iby_stoklari().items():
+    site_stogunu_guncelle(kod, miktar)</code></pre>
+<pre><code># Siparişi IBY&#x27;ye gönderme + durumunu sorma (Python 3 + requests)
+import requests
+
+ADRES = &quot;https://mobil.firmaniz.com/api/v1&quot;
+BASLIK = {&quot;X-API-Key&quot;: &quot;iby_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX&quot;}
+
+siparis = {
+    &quot;harici_no&quot;: &quot;WEB-1001&quot;,                         # sitenizin sipariş no — aynısı ikinci kez açılmaz
+    &quot;musteri&quot;: {&quot;unvan&quot;: &quot;Ayşe Yılmaz&quot;, &quot;email&quot;: &quot;ayse@ornek.com&quot;, &quot;telefon&quot;: &quot;05550000000&quot;,
+                &quot;sehir&quot;: &quot;Bursa&quot;, &quot;adres&quot;: &quot;Nilüfer, Bursa&quot;},
+    &quot;kalemler&quot;: [{&quot;kod&quot;: &quot;MT-1001&quot;, &quot;miktar&quot;: 2, &quot;birim_fiyat&quot;: 125.0}],
+    &quot;teslim_adresi&quot;: &quot;Nilüfer, Bursa&quot;,
+}
+r = requests.post(f&quot;{ADRES}/siparisler&quot;, json=siparis, headers=BASLIK, timeout=30)
+if r.status_code != 200:
+    print(&quot;Hata:&quot;, r.status_code, r.json().get(&quot;hata&quot;))      # ağ hatasında aynı harici_no ile yeniden gönderin
+else:
+    s = r.json()
+    print(s[&quot;siparis_no&quot;], s[&quot;durum&quot;], &quot;(daha önce gelmiş)&quot; if s[&quot;mukerrer&quot;] else &quot;&quot;)
+
+# Sonra durumunu sorun (kargoya verildi mi?)
+d = requests.get(f&quot;{ADRES}/siparisler&quot;, headers=BASLIK, params={&quot;harici_no&quot;: &quot;WEB-1001&quot;}, timeout=30).json()
+print(d[&quot;durum&quot;], [(k[&quot;kod&quot;], k[&quot;teslim_edilen&quot;]) for k in d[&quot;kalemler&quot;]])</code></pre>
+
+<h2 id="ornek-php">9. Örnek: PHP</h2>
+<pre><code>&lt;?php
+// PHP (WooCommerce / OpenCart vb. eklentisinde) — stok okuma
+$adres = &quot;https://mobil.firmaniz.com/api/v1&quot;;
+$ch = curl_init(&quot;$adres/stok?sayfa=1&amp;adet=500&quot;);
+curl_setopt_array($ch, [
+    CURLOPT_HTTPHEADER =&gt; [&quot;X-API-Key: iby_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX&quot;],
+    CURLOPT_RETURNTRANSFER =&gt; true,
+    CURLOPT_TIMEOUT =&gt; 30,
+]);
+$veri = json_decode(curl_exec($ch), true);
+$kod = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+curl_close($ch);
+if ($kod !== 200) { error_log(&quot;IBY: &quot; . ($veri[&quot;hata&quot;] ?? $kod)); exit; }
+foreach ($veri[&quot;kayitlar&quot;] as $u) {
+    // $u[&quot;kod&quot;] = SKU, $u[&quot;kullanilabilir&quot;] = satılabilir stok
+}</code></pre>
+</main>
+<footer>IBY ERP · Dış Sistem API v1 · Sorular için: info@ibyerp.com · WhatsApp 0542 284 61 16</footer>
+</body></html>
