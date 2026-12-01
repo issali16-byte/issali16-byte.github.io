@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  305,
-    "sema":  "2026.11.30.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL305/IBY_ERP.exe",
-    "sha256":  "d2ae17a430f0088b9c1779ef624df51a80fa3cca2ed744d0e4cef174f1e26752",
-    "boyut":  53171514,
-    "notlar":  "PL305: raporlu ve ucretsiz izin gunleri bordrodan duser (SGK eksik gun); mizan yil basindan acilir",
-    "tarih":  "2026-12-01 14:20"
+    "yama":  306,
+    "sema":  "2026.12.01.1",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL306/IBY_ERP.exe",
+    "sha256":  "5844d734d1caa99c49e331b0051768bddb4536170818cf02913a484c002f474b",
+    "boyut":  53189548,
+    "notlar":  "PL306: dis sistem API - Yonetim \u003e API Anahtarlari; e-ticaret / baska program anahtarla urun, stok ve musteri okur",
+    "tarih":  "2026-12-01 16:22"
 }
