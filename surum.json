@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  307,
+    "yama":  308,
     "sema":  "2026.12.01.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL307/IBY_ERP.exe",
-    "sha256":  "c6204cbcd1d549075763b9fdfd8cb148e1cfe289049a22034a74d08444954ea8",
-    "boyut":  53194154,
-    "notlar":  "PL307: dis sistem API ile e-ticaret siparisi programa duser; ayni siparis iki kez acilmaz, onay kurallari gecerli",
-    "tarih":  "2026-12-01 17:25"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL308/IBY_ERP.exe",
+    "sha256":  "39668c54643b128ea9bb943145d2b77fa5a8a8be6443abcd63273b4a59c9c252",
+    "boyut":  53310565,
+    "notlar":  "PL308: indirenlere ornek fabrika (IBY Otomotiv, son 3 ay dolu) - ilk kurulumda ikinci secenek, Yardim \u003e Ornek Fabrikayi Kur",
+    "tarih":  "2026-12-01 18:06"
 }
