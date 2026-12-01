@@ -4,7 +4,10 @@
    - Dönüşümler için dataLayer olayları: iby_indir (indirme sayfası açıldı), iby_whatsapp (WhatsApp bağlantısı tıklandı).
      Etiket Yöneticisi'nde 'Özel Etkinlik' tetikleyicisiyle Google Ads dönüşümüne bağlanır. */
 (function (w, d) {
+  /* GTM-KV4JWR9C: Google Ads'in oluşturduğu Google etiketi (Etiket Yöneticisi arayüzünde görünmez; içinde AW-18607284816
+     ve 'ibyerp.com/indir' sayfa yükleme dönüşümü). WhatsApp dönüşümü kodla: aşağıdaki gtag('event', 'conversion'). */
   var GTM = 'GTM-KV4JWR9C', ANAHTAR = 'iby_cerez_onayi';
+  var WHATSAPP_DONUSUM = 'AW-18607284816/BWDHCNyGoMMdENDE0qhF';
   w.dataLayer = w.dataLayer || [];
   function gtag() { w.dataLayer.push(arguments); }
   w.gtag = w.gtag || gtag;
@@ -31,7 +34,11 @@
   d.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a') : null;
     if (!a) return;
-    if (/wa\.me\//.test(a.href)) w.dataLayer.push({ event: 'iby_whatsapp' });
+    if (/wa\.me\//.test(a.href)) {
+      w.dataLayer.push({ event: 'iby_whatsapp' });
+      /* Google Ads 'WhatsApp iletişim' dönüşümü (Kişi) — sayfa WhatsApp'a geçerken de gitsin diye beacon */
+      gtag('event', 'conversion', { send_to: WHATSAPP_DONUSUM, transport_type: 'beacon' });
+    }
     else if (/\/indir\/?$/.test(a.getAttribute('href') || '')) w.dataLayer.push({ event: 'iby_indir_tikla' });
   }, true);
 
