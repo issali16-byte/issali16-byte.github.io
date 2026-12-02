@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  318,
-    "sema":  "2026.12.02.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL318/IBY_ERP.exe",
-    "sha256":  "5e0f2c3ea23c91134582ce3acb29be654f839de2c01014eb3ebba6c5931a9d9f",
-    "boyut":  53410184,
-    "notlar":  "PL318: raporun ilk 2 gunu - isveren oderse prim gunu sayilir (ayar, varsayilan Hayir)",
-    "tarih":  "2026-12-02 15:17"
+    "yama":  319,
+    "sema":  "2026.12.02.3",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL319/IBY_ERP.exe",
+    "sha256":  "f630092610f0c92e46ca3df5b561ca4d6dd0f7415cd843c5e9e0d8bede8654f8",
+    "boyut":  53429076,
+    "notlar":  "PL319: SQL sorgusu - yalniz yonetici, yalniz okuma; kaydet, calistir, Excel, yazdir",
+    "tarih":  "2026-12-02 15:39"
 }
