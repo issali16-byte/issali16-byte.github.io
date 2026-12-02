@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  314,
+    "yama":  315,
     "sema":  "2026.12.02.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL314/IBY_ERP.exe",
-    "sha256":  "c8ac63d8fcb65497059947652ac8d0df5bc7b88e882abf7fec41f3c1e7233fd5",
-    "boyut":  53378440,
-    "notlar":  "PL314: personel avansi - tek, taksitli ve toplu (ay ortasi, yarim maas) avans; bordroda otomatik kesinti",
-    "tarih":  "2026-12-02 13:15"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL315/IBY_ERP.exe",
+    "sha256":  "73dc6208fd000bc14def651b1747bf09d5348fa2c6091a84b7731979177a50a3",
+    "boyut":  53379358,
+    "notlar":  "PL315: kilavuz - bordroda gun sayisi (SGK prim gunu, raporlu izin, ay ici giris / cikis)",
+    "tarih":  "2026-12-02 13:54"
 }
