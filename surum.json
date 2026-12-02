@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  312,
+    "yama":  313,
     "sema":  "2026.12.01.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL312/IBY_ERP.exe",
-    "sha256":  "a41afdcda514af143935a38cbf566b7771e3aadb8c38ecd36de58f6b26108468",
-    "boyut":  51717447,
-    "notlar":  "API dokumani sayfasi; kullanici tanimli tablolar (Yonetim \u003e Kullanici Tanimli Tablolar)",
-    "tarih":  "2026-12-01 23:04"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL313/IBY_ERP.exe",
+    "sha256":  "240397affdabcaf9d4da2f0e978e054b7a3d5325b4f75d7a0f4b2681ee22222e",
+    "boyut":  53351254,
+    "notlar":  "PL313: bordro gunu SGK kuralina gore - ay icinde giris/cikista gercek takvim gunu, rapor ve ucretsiz izin ayin gercek gun sayisindan duser",
+    "tarih":  "2026-12-02 12:05"
 }
