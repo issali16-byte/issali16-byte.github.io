@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  316,
-    "sema":  "2026.12.02.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL316/IBY_ERP.exe",
-    "sha256":  "68db8737d4fd3334342bb652d0a81ccfe01351793562d3ddb44241b4830c3242",
-    "boyut":  53406873,
-    "notlar":  "PL316: kart okuyucu (PDKS) puantaj aktarma - Excel / CSV, fazla mesai, devamsizlik",
-    "tarih":  "2026-12-02 14:30"
+    "yama":  317,
+    "sema":  "2026.12.02.2",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL317/IBY_ERP.exe",
+    "sha256":  "22606583fe17884662a04d55760fb3742fd43806f0a93985553e232021d4a8e8",
+    "boyut":  53409489,
+    "notlar":  "PL317: fazla mesai bordroya - brut / 225 x 1,5 x saat, form ve pusulada ayri satir",
+    "tarih":  "2026-12-02 14:59"
 }
