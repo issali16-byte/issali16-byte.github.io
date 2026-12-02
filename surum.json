@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  317,
+    "yama":  318,
     "sema":  "2026.12.02.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL317/IBY_ERP.exe",
-    "sha256":  "22606583fe17884662a04d55760fb3742fd43806f0a93985553e232021d4a8e8",
-    "boyut":  53409489,
-    "notlar":  "PL317: fazla mesai bordroya - brut / 225 x 1,5 x saat, form ve pusulada ayri satir",
-    "tarih":  "2026-12-02 14:59"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL318/IBY_ERP.exe",
+    "sha256":  "5e0f2c3ea23c91134582ce3acb29be654f839de2c01014eb3ebba6c5931a9d9f",
+    "boyut":  53410184,
+    "notlar":  "PL318: raporun ilk 2 gunu - isveren oderse prim gunu sayilir (ayar, varsayilan Hayir)",
+    "tarih":  "2026-12-02 15:17"
 }
