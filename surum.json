@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  313,
-    "sema":  "2026.12.01.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL313/IBY_ERP.exe",
-    "sha256":  "240397affdabcaf9d4da2f0e978e054b7a3d5325b4f75d7a0f4b2681ee22222e",
-    "boyut":  53351254,
-    "notlar":  "PL313: bordro gunu SGK kuralina gore - ay icinde giris/cikista gercek takvim gunu, rapor ve ucretsiz izin ayin gercek gun sayisindan duser",
-    "tarih":  "2026-12-02 12:05"
+    "yama":  314,
+    "sema":  "2026.12.02.1",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL314/IBY_ERP.exe",
+    "sha256":  "c8ac63d8fcb65497059947652ac8d0df5bc7b88e882abf7fec41f3c1e7233fd5",
+    "boyut":  53378440,
+    "notlar":  "PL314: personel avansi - tek, taksitli ve toplu (ay ortasi, yarim maas) avans; bordroda otomatik kesinti",
+    "tarih":  "2026-12-02 13:15"
 }
