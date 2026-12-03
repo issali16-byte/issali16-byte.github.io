@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  320,
+    "yama":  321,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL320/IBY_ERP.exe",
-    "sha256":  "9683d802b14683069dbb9c35136609582484a8c5c41e826063615d2c8dca7dfc",
-    "boyut":  53431610,
-    "notlar":  "PL320: dovizli satinalma siparisine kartin doviz fiyati, listede doviz tutari, Excel\u0027de firma adi ve sayilar",
-    "tarih":  "2026-12-03 10:49"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL321/IBY_ERP.exe",
+    "sha256":  "c9370476cee3a6f8ed422575863dcd5dc89a792430c9180a9dd31325bb0dd779",
+    "boyut":  53434145,
+    "notlar":  "PL321: bobinde m2 / metre fiyat cevirici - satinalma siparisi ve siparis ciktisi",
+    "tarih":  "2026-12-03 11:23"
 }
