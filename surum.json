@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  323,
+    "yama":  324,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL323/IBY_ERP.exe",
-    "sha256":  "84df73953fe20eb2560a467f8efa22f43d4c507b6f1429d8898a70cb8f78da20",
-    "boyut":  53436891,
-    "notlar":  "PL323: bobin stok uyarida yakin en toleransi - asagi / yukari 5 mm, yakin enin fazlasi sayilir",
-    "tarih":  "2026-12-03 12:28"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL324/IBY_ERP.exe",
+    "sha256":  "be74b67df0b5f0c044b571aeba2e22c29c5e37c39a6b60645ba304300b410cda",
+    "boyut":  53438376,
+    "notlar":  "PL324: satinalma listesinde Yazdir secili siparisin formunu basar",
+    "tarih":  "2026-12-03 13:23"
 }
