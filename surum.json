@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  324,
+    "yama":  325,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL324/IBY_ERP.exe",
-    "sha256":  "be74b67df0b5f0c044b571aeba2e22c29c5e37c39a6b60645ba304300b410cda",
-    "boyut":  53438376,
-    "notlar":  "PL324: satinalma listesinde Yazdir secili siparisin formunu basar",
-    "tarih":  "2026-12-03 13:23"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL325/IBY_ERP.exe",
+    "sha256":  "3482be2860dc4496bd1b1ec4edb01ca3dab7f69dc347c83d9223d74b326dfc2a",
+    "boyut":  53447202,
+    "notlar":  "PL325: bobin toplu kalan girisi - is emrine gore, varsayilan bitti, tek onay",
+    "tarih":  "2026-12-03 14:44"
 }
