@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  322,
+    "yama":  323,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL322/IBY_ERP.exe",
-    "sha256":  "a257a4d0408af5a384e90b57afb7d8aa14c30777427743046fb851e7fb35d250",
-    "boyut":  53434917,
-    "notlar":  "PL322: satin alma onerisi secili donemin kullanimina gore, en cok kullanilan once",
-    "tarih":  "2026-12-03 11:46"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL323/IBY_ERP.exe",
+    "sha256":  "84df73953fe20eb2560a467f8efa22f43d4c507b6f1429d8898a70cb8f78da20",
+    "boyut":  53436891,
+    "notlar":  "PL323: bobin stok uyarida yakin en toleransi - asagi / yukari 5 mm, yakin enin fazlasi sayilir",
+    "tarih":  "2026-12-03 12:28"
 }
