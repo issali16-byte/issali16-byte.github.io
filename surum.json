@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  321,
+    "yama":  322,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL321/IBY_ERP.exe",
-    "sha256":  "c9370476cee3a6f8ed422575863dcd5dc89a792430c9180a9dd31325bb0dd779",
-    "boyut":  53434145,
-    "notlar":  "PL321: bobinde m2 / metre fiyat cevirici - satinalma siparisi ve siparis ciktisi",
-    "tarih":  "2026-12-03 11:23"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL322/IBY_ERP.exe",
+    "sha256":  "a257a4d0408af5a384e90b57afb7d8aa14c30777427743046fb851e7fb35d250",
+    "boyut":  53434917,
+    "notlar":  "PL322: satin alma onerisi secili donemin kullanimina gore, en cok kullanilan once",
+    "tarih":  "2026-12-03 11:46"
 }
