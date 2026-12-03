@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  319,
+    "yama":  320,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL319/IBY_ERP.exe",
-    "sha256":  "f630092610f0c92e46ca3df5b561ca4d6dd0f7415cd843c5e9e0d8bede8654f8",
-    "boyut":  53429076,
-    "notlar":  "PL319: SQL sorgusu - yalniz yonetici, yalniz okuma; kaydet, calistir, Excel, yazdir",
-    "tarih":  "2026-12-02 15:39"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL320/IBY_ERP.exe",
+    "sha256":  "9683d802b14683069dbb9c35136609582484a8c5c41e826063615d2c8dca7dfc",
+    "boyut":  53431610,
+    "notlar":  "PL320: dovizli satinalma siparisine kartin doviz fiyati, listede doviz tutari, Excel\u0027de firma adi ve sayilar",
+    "tarih":  "2026-12-03 10:49"
 }
