@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  325,
+    "yama":  326,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL325/IBY_ERP.exe",
-    "sha256":  "3482be2860dc4496bd1b1ec4edb01ca3dab7f69dc347c83d9223d74b326dfc2a",
-    "boyut":  53447202,
-    "notlar":  "PL325: bobin toplu kalan girisi - is emrine gore, varsayilan bitti, tek onay",
-    "tarih":  "2026-12-03 14:44"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL326/IBY_ERP.exe",
+    "sha256":  "856cb026f91e16d9a1be385d9fc49cb32f0284d4e420b70e0f4c1851d797397e",
+    "boyut":  53450178,
+    "notlar":  "PL326: bobini kalanla diger is emrine ver - kalan bobin giris ve toplu kalan girisi",
+    "tarih":  "2026-12-03 15:32"
 }
