@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  327,
+    "yama":  328,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL327/IBY_ERP.exe",
-    "sha256":  "706f94330f91ed0139ef7afe008d31833dce13e4f06b3db76c0c36b67c47073c",
-    "boyut":  53454487,
-    "notlar":  "PL327: veritabani adi sirket adindan acilir (bas harfler + VT), sabit SHVT kaldirildi",
-    "tarih":  "2026-12-04 11:00"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL328/IBY_ERP.exe",
+    "sha256":  "d10debea011e971942a484191336c6cfc227ab5dfc0f56496d30d9f1c127282e",
+    "boyut":  53457060,
+    "notlar":  "PL328: ana veritabani bulma saglamlasti, Intersam IEVT",
+    "tarih":  "2026-12-04 12:29"
 }
