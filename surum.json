@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  329,
+    "yama":  330,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL329/IBY_ERP.exe",
-    "sha256":  "6c8bd1b24ae4d9a83c5b9d83879724ba36575d9ec53ca5bcacbeceee7b39e38a",
-    "boyut":  53463294,
-    "notlar":  "PL329: isimli kullanici lisansi (25/50/75/100 = islem yapabilen kisi)",
-    "tarih":  "2026-12-04 16:23"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL330/IBY_ERP.exe",
+    "sha256":  "87558b218e496c1396cec5f0a3592b1dd7dd3e6bae6c61361f357cd37535a162",
+    "boyut":  53463377,
+    "notlar":  "PL330: sunucu hazirlik araci, musteri paketi sirket adli veritabani, guvenlik duvari",
+    "tarih":  "2026-12-04 17:40"
 }
