@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  331,
+    "yama":  333,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL331/IBY_ERP.exe",
-    "sha256":  "736d5dbd65460b09309c2879fc45c771a1b699292af64f93edea6f1eed0c7c2d",
-    "boyut":  53478271,
-    "notlar":  "PL331: Eski programin Excel\u0027i oldugu gibi aktarilir - urun ve cari aktariminda sutun esleme penceresi",
-    "tarih":  "2026-12-07 12:03"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL333/IBY_ERP.exe",
+    "sha256":  "8fa305726fbbf321fe1a3716f2ee6d5b6b89c5e095638459d0f69d25a01e221a",
+    "boyut":  53483841,
+    "notlar":  "PL333: Sutun esleme personel, acilis stogu, recete, cek, siparis aktarimlarinda + sabit deger",
+    "tarih":  "2026-12-07 13:37"
 }
