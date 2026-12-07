@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  333,
+    "yama":  334,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL333/IBY_ERP.exe",
-    "sha256":  "8fa305726fbbf321fe1a3716f2ee6d5b6b89c5e095638459d0f69d25a01e221a",
-    "boyut":  53483841,
-    "notlar":  "PL333: Sutun esleme personel, acilis stogu, recete, cek, siparis aktarimlarinda + sabit deger",
-    "tarih":  "2026-12-07 13:37"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL334/IBY_ERP.exe",
+    "sha256":  "4bd26c6b367876d15f9293933eaf91979baa2ea979fa0cac8e3589e35e27756a",
+    "boyut":  53487924,
+    "notlar":  "PL334: Cari acilis bakiyesi Borc / Alacak iki sutundan ya da B / A ile aktarilir",
+    "tarih":  "2026-12-07 14:22"
 }
