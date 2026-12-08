@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  338,
+    "yama":  339,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL338/IBY_ERP.exe",
-    "sha256":  "5c53589b384d715c2ca7f1a11ccaf19ed2168ee673e5859feb452ee785584d0a",
-    "boyut":  53531517,
-    "notlar":  "PL338: Internetsiz calisma - e-Fatura / e-Irsaliye bekler, internet gelince Bekleyenleri Gonder",
-    "tarih":  "2026-12-07 17:33"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL339/IBY_ERP.exe",
+    "sha256":  "e1ae07248556279685c203ef34fb5695b33928b9469eb52e96e3d819f5cfcc5b",
+    "boyut":  53536121,
+    "notlar":  "PL339: Satin alma onerisi tek kural (MRP gibi): stok, yolda (acik siparis) ve talepte (acik talep) dusulur - Stok, Bobin ve MRP ayni",
+    "tarih":  "2026-12-08 10:26"
 }
