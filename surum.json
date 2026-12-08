@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  339,
+    "yama":  340,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL339/IBY_ERP.exe",
-    "sha256":  "e1ae07248556279685c203ef34fb5695b33928b9469eb52e96e3d819f5cfcc5b",
-    "boyut":  53536121,
-    "notlar":  "PL339: Satin alma onerisi tek kural (MRP gibi): stok, yolda (acik siparis) ve talepte (acik talep) dusulur - Stok, Bobin ve MRP ayni",
-    "tarih":  "2026-12-08 10:26"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL340/IBY_ERP.exe",
+    "sha256":  "4a2bc383e0f2679256f22a727befed2891f5473fe1851b01888d5c472c699ef2",
+    "boyut":  53536467,
+    "notlar":  "PL340: Mal kabulde bobin kalemleri stoga yazilmaz ama siparisin teslimine sayilir - siparis Kismi Teslim / Teslim Alindi olur",
+    "tarih":  "2026-12-08 13:11"
 }
