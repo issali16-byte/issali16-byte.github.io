@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  340,
+    "yama":  341,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL340/IBY_ERP.exe",
-    "sha256":  "4a2bc383e0f2679256f22a727befed2891f5473fe1851b01888d5c472c699ef2",
-    "boyut":  53536467,
-    "notlar":  "PL340: Mal kabulde bobin kalemleri stoga yazilmaz ama siparisin teslimine sayilir - siparis Kismi Teslim / Teslim Alindi olur",
-    "tarih":  "2026-12-08 13:11"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL341/IBY_ERP.exe",
+    "sha256":  "155f2c60d6e45abe44d13241e86c55c6ae46a7f9e89a88a54b0771d9712bd4d3",
+    "boyut":  53538284,
+    "notlar":  "PL341: Bobin satin alma onerisinde yakin en (+-5 mm) - komsu enin fazlasi eksigi karsilar, Yakin En sutunu",
+    "tarih":  "2026-12-08 17:10"
 }
