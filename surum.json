@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  341,
+    "yama":  342,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL341/IBY_ERP.exe",
-    "sha256":  "155f2c60d6e45abe44d13241e86c55c6ae46a7f9e89a88a54b0771d9712bd4d3",
-    "boyut":  53538284,
-    "notlar":  "PL341: Bobin satin alma onerisinde yakin en (+-5 mm) - komsu enin fazlasi eksigi karsilar, Yakin En sutunu",
-    "tarih":  "2026-12-08 17:10"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL342/IBY_ERP.exe",
+    "sha256":  "c253169ef5ce35bbe43ed6b5a180193a7a01c8c1e2c353ee0cdf267d013d0b3f",
+    "boyut":  53542504,
+    "notlar":  "PL342: Bobin onerisinde muadil (+-5 mm) - eksik en cok kullanilan muadile eklenir, takip disi onerilmez, Yakin En Stogu sutunu, kullanima gore sira",
+    "tarih":  "2026-12-08 18:03"
 }
