@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  348,
+    "yama":  349,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL348/IBY_ERP.exe",
-    "sha256":  "5eb76211101d9bd8370a4950dbe74523247ae1f72f29ca6772a6bbfe13d6a179",
-    "boyut":  57741906,
-    "notlar":  "PL348: Grafik \u003e Bicaklar / Kliseler / Zetler arsivi (Yeni Ekle, Excel\u0027den Aktar, Excel Sablonu, gorsel) + Grafik Islerine Excel\u0027den Aktar",
-    "tarih":  "2026-12-09 16:06"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL349/IBY_ERP.exe",
+    "sha256":  "d8bcd66389ee3eb8b9e3c1edfc2d90561b27219fcb8731f2d600e59378c965c3",
+    "boyut":  57750512,
+    "notlar":  "PL349: Baski Onayinda barkod okutma - numune barkodu beklenenle ve EAN kontrol hanesiyle karsilastirilir, is emri formu barkodu okutulur; Grafik Islerine Barkod alani",
+    "tarih":  "2026-12-09 16:25"
 }
