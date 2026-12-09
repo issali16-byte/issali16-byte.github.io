@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  343,
+    "yama":  344,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL343/IBY_ERP.exe",
-    "sha256":  "beacb0253963fcbca23914da4c09db5ff4497ee4a47e6ee25b5c1946b730650e",
-    "boyut":  53542866,
-    "notlar":  "PL343: Bobin onerisinde muadile yalniz tuketim eksigi eklenir (kritik seviye degil), Muadil Stogu sutunu 0 m dahil, \u0027215 icin +225 m\u0027 yazisi",
-    "tarih":  "2026-12-09 11:17"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL344/IBY_ERP.exe",
+    "sha256":  "a71294a4f0ad809b6b56c56d6ac134483631cb46db03b1ff39cbfcaca110758c",
+    "boyut":  57661986,
+    "notlar":  "PL344: Grafik ek modulu - Baski Onayi: onayli grafik (PDF/resim) ile basilan numune karsilastirmasi, fark haritasi, kontrol listesi, rapor, is emri no ile dosya arsivi",
+    "tarih":  "2026-12-09 12:14"
 }
