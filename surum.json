@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  342,
+    "yama":  343,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL342/IBY_ERP.exe",
-    "sha256":  "c253169ef5ce35bbe43ed6b5a180193a7a01c8c1e2c353ee0cdf267d013d0b3f",
-    "boyut":  53542504,
-    "notlar":  "PL342: Bobin onerisinde muadil (+-5 mm) - eksik en cok kullanilan muadile eklenir, takip disi onerilmez, Yakin En Stogu sutunu, kullanima gore sira",
-    "tarih":  "2026-12-08 18:03"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL343/IBY_ERP.exe",
+    "sha256":  "beacb0253963fcbca23914da4c09db5ff4497ee4a47e6ee25b5c1946b730650e",
+    "boyut":  53542866,
+    "notlar":  "PL343: Bobin onerisinde muadile yalniz tuketim eksigi eklenir (kritik seviye degil), Muadil Stogu sutunu 0 m dahil, \u0027215 icin +225 m\u0027 yazisi",
+    "tarih":  "2026-12-09 11:17"
 }
