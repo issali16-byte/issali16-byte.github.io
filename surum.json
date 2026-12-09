@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  344,
+    "yama":  345,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL344/IBY_ERP.exe",
-    "sha256":  "a71294a4f0ad809b6b56c56d6ac134483631cb46db03b1ff39cbfcaca110758c",
-    "boyut":  57661986,
-    "notlar":  "PL344: Grafik ek modulu - Baski Onayi: onayli grafik (PDF/resim) ile basilan numune karsilastirmasi, fark haritasi, kontrol listesi, rapor, is emri no ile dosya arsivi",
-    "tarih":  "2026-12-09 12:14"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL345/IBY_ERP.exe",
+    "sha256":  "ee9f059557306b6561486ce03653fdd9c474eca8834150c7c6d54821b8dfd614",
+    "boyut":  57661533,
+    "notlar":  "PL345: Bobin onerisinde muadile ekleme kalkti - Muadil sutunu yok, her en kendi onerisi; Muadil Stogu bilgi olarak kalir, karar isletmenin",
+    "tarih":  "2026-12-09 12:55"
 }
