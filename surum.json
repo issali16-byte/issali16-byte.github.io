@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  345,
+    "yama":  346,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL345/IBY_ERP.exe",
-    "sha256":  "ee9f059557306b6561486ce03653fdd9c474eca8834150c7c6d54821b8dfd614",
-    "boyut":  57661533,
-    "notlar":  "PL345: Bobin onerisinde muadile ekleme kalkti - Muadil sutunu yok, her en kendi onerisi; Muadil Stogu bilgi olarak kalir, karar isletmenin",
-    "tarih":  "2026-12-09 12:55"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL346/IBY_ERP.exe",
+    "sha256":  "f38ba1b030f74deb996ece016f65a4a54e06a3568677750cbb41760b74476a00",
+    "boyut":  57662298,
+    "notlar":  "PL346: Grafik ek modulu acilmiyordu - duzeltildi; Ek Moduller penceresinde Kaydet hep gorunur",
+    "tarih":  "2026-12-09 14:10"
 }
