@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  349,
+    "yama":  351,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL349/IBY_ERP.exe",
-    "sha256":  "d8bcd66389ee3eb8b9e3c1edfc2d90561b27219fcb8731f2d600e59378c965c3",
-    "boyut":  57750512,
-    "notlar":  "PL349: Baski Onayinda barkod okutma - numune barkodu beklenenle ve EAN kontrol hanesiyle karsilastirilir, is emri formu barkodu okutulur; Grafik Islerine Barkod alani",
-    "tarih":  "2026-12-09 16:25"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL351/IBY_ERP.exe",
+    "sha256":  "5e95b01634f6730c512f3ef9cda60dd154cacf0b682137a3a71620bf99a1b1d3",
+    "boyut":  57750821,
+    "notlar":  "PL351: Paralel testler (yayin suresi kisaldi) + barkod kontrolu uzunluktan bagimsiz (is emri barkodu dogru eslesir)",
+    "tarih":  "2026-12-09 17:35"
 }
