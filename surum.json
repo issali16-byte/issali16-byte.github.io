@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  347,
+    "yama":  348,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL347/IBY_ERP.exe",
-    "sha256":  "f7d361a477357823da671444a3ca39c79781be9fe8fc3a1c54c0407bcbe78c56",
-    "boyut":  57701655,
-    "notlar":  "PL347: Grafik Isleri - is karti, surumler (R01, R02), prepress kontrolu, musteri onayi (kanitli), onay formu; Baski Onayi onayli grafigi kendisi yukler",
-    "tarih":  "2026-12-09 15:14"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL348/IBY_ERP.exe",
+    "sha256":  "5eb76211101d9bd8370a4950dbe74523247ae1f72f29ca6772a6bbfe13d6a179",
+    "boyut":  57741906,
+    "notlar":  "PL348: Grafik \u003e Bicaklar / Kliseler / Zetler arsivi (Yeni Ekle, Excel\u0027den Aktar, Excel Sablonu, gorsel) + Grafik Islerine Excel\u0027den Aktar",
+    "tarih":  "2026-12-09 16:06"
 }
