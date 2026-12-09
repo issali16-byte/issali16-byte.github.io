@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  346,
+    "yama":  347,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL346/IBY_ERP.exe",
-    "sha256":  "f38ba1b030f74deb996ece016f65a4a54e06a3568677750cbb41760b74476a00",
-    "boyut":  57662298,
-    "notlar":  "PL346: Grafik ek modulu acilmiyordu - duzeltildi; Ek Moduller penceresinde Kaydet hep gorunur",
-    "tarih":  "2026-12-09 14:10"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL347/IBY_ERP.exe",
+    "sha256":  "f7d361a477357823da671444a3ca39c79781be9fe8fc3a1c54c0407bcbe78c56",
+    "boyut":  57701655,
+    "notlar":  "PL347: Grafik Isleri - is karti, surumler (R01, R02), prepress kontrolu, musteri onayi (kanitli), onay formu; Baski Onayi onayli grafigi kendisi yukler",
+    "tarih":  "2026-12-09 15:14"
 }
