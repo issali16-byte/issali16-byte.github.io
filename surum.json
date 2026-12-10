@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  353,
+    "yama":  354,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL353/IBY_ERP.exe",
-    "sha256":  "86bc702eccb5c4c0bd3c2ea2b9f03db54039c62b3c537a056ad8dd678a268b71",
-    "boyut":  57768751,
-    "notlar":  "PL353: Montaj kenar payi 3 mm, elle degisir + sirket varsayilani",
-    "tarih":  "2026-12-10 10:50"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL354/IBY_ERP.exe",
+    "sha256":  "7afa8bb9620a2bf0ff0c17c43e89f63c0d1e62a5807d848fce8750a1f5708fc0",
+    "boyut":  57773251,
+    "notlar":  "PL354: Is emri okutunca bicak (Grafik Isi bicak kodu, Montaj is emri kutusu, Baski Onayinda bicak)",
+    "tarih":  "2026-12-10 11:28"
 }
