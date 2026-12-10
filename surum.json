@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  355,
+    "yama":  356,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL355/IBY_ERP.exe",
-    "sha256":  "50f43459c5004cd7774ffd1fe951abe140874690b2948716029d5f3c188d8c70",
-    "boyut":  57813122,
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL356/IBY_ERP.exe",
+    "sha256":  "cc30c524004295b507872012edcd20a6ff397fea7245e330d78505f73093339d",
+    "boyut":  57825840,
     "notlar":  "PL355: Grafik - Renk Kartlari (renkler, murekkep recetesi, hedef Lab, DeltaE2000 olcum)",
-    "tarih":  "2026-12-10 11:42"
+    "tarih":  "2026-12-10 12:14"
 }
