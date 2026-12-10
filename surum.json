@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  358,
-    "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL358/IBY_ERP.exe",
-    "sha256":  "7905e959fec60b7f6fd7f2d4aaef2337ceb430c04e2ce33b19d8b26e67c3b0e1",
-    "boyut":  57852004,
-    "notlar":  "PL358: Makine basinda baski onayi - operator Atolye Ekranindan numune fotografiyla onay ister, Grafik bolumu kontrol edip karar verir, sonuc kartta gorunur",
-    "tarih":  "2026-12-10 13:20"
+    "yama":  359,
+    "sema":  "2026.12.10.1",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL359/IBY_ERP.exe",
+    "sha256":  "f4dc9b2bcbcecff447027222071070419604a17c39e8afc85532783595bfd91d",
+    "boyut":  57887321,
+    "notlar":  "PL359: Bakim - ariza bildirimi ve bakim is emri; atolyede Ariza durusu bakima duser; makine kartinda is merkezi + kritiklik",
+    "tarih":  "2026-12-10 14:45"
 }
