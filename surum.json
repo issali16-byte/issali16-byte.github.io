@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  360,
-    "sema":  "2026.12.10.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL360/IBY_ERP.exe",
-    "sha256":  "f5099dc8d8d299d33f58f23ba4c72c5552ab1a988c1a3f0d8a989a5e8d1a8675",
-    "boyut":  57920150,
-    "notlar":  "PL360: Onleyici bakim plani - takvim / calisma saati, kontrol listesi, vadesi gelene Planli is emri",
-    "tarih":  "2026-12-10 15:06"
+    "yama":  362,
+    "sema":  "2026.12.10.3",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL362/IBY_ERP.exe",
+    "sha256":  "5202254b3125fa075cd1209f177c592fd46b5dfdbd13a81b07639d68f052bd52",
+    "boyut":  57964568,
+    "notlar":  "PL362: Bakim - yedek parca / iscilik / dis servis maliyeti ve muhasebesi (730/153, makinenin maliyet merkezi); Bakim Raporlari: MTBF, MTTR, plan uyumu, ariza nedenleri, makine maliyeti, OEE",
+    "tarih":  "2026-12-10 15:32"
 }
