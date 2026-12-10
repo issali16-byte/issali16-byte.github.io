@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  366,
-    "sema":  "2026.12.10.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL366/IBY_ERP.exe",
-    "sha256":  "eab63bb9d02151911f2205be50538a2a7df5f6cf6d709f1d7df29ddd69ab0e8e",
-    "boyut":  57996488,
-    "notlar":  "PL366: Rota is emrine gelir (Pres \u003e Kaynak \u003e Montaj, sure miktara gore), atolyede istasyon istasyon ve sira kurali (ayar); Fasona Gidecekler Depo menusunde, gonderimi depocu yapar",
-    "tarih":  "2026-12-10 16:54"
+    "yama":  367,
+    "sema":  "2026.12.10.4",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL367/IBY_ERP.exe",
+    "sha256":  "6fd977233cf035ac94c74e65acb44574a4305562069b02527dbb3545468a35e2",
+    "boyut":  58003713,
+    "notlar":  "PL367: Iscilik + genel uretim gideri urun maliyetine (olculen sure x is merkezi TL/saat, 7/A 721/731), is emri detayinda Maliyet sekmesi. Sema degisti: Guncelleme Sihirbazi",
+    "tarih":  "2026-12-10 17:26"
 }
