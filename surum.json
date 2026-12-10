@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  354,
+    "yama":  355,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL354/IBY_ERP.exe",
-    "sha256":  "7afa8bb9620a2bf0ff0c17c43e89f63c0d1e62a5807d848fce8750a1f5708fc0",
-    "boyut":  57773251,
-    "notlar":  "PL354: Is emri okutunca bicak (Grafik Isi bicak kodu, Montaj is emri kutusu, Baski Onayinda bicak)",
-    "tarih":  "2026-12-10 11:28"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL355/IBY_ERP.exe",
+    "sha256":  "50f43459c5004cd7774ffd1fe951abe140874690b2948716029d5f3c188d8c70",
+    "boyut":  57813122,
+    "notlar":  "PL355: Grafik - Renk Kartlari (renkler, murekkep recetesi, hedef Lab, DeltaE2000 olcum)",
+    "tarih":  "2026-12-10 11:42"
 }
