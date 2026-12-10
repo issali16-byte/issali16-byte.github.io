@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  351,
+    "yama":  352,
     "sema":  "2026.12.02.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL351/IBY_ERP.exe",
-    "sha256":  "5e95b01634f6730c512f3ef9cda60dd154cacf0b682137a3a71620bf99a1b1d3",
-    "boyut":  57750821,
-    "notlar":  "PL351: Paralel testler (yayin suresi kisaldi) + barkod kontrolu uzunluktan bagimsiz (is emri barkodu dogru eslesir)",
-    "tarih":  "2026-12-09 17:35"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL352/IBY_ERP.exe",
+    "sha256":  "74ef45ab8073c2979ff1f25fcacae37577afc16555a5cd0a370d96c67b3c6e47",
+    "boyut":  57768737,
+    "notlar":  "PL352: Grafik - Montaj / Bobin Eni (gereken bobin eni, zet onerisi, siparis metresi, stokta uygun bobin)",
+    "tarih":  "2026-12-10 10:19"
 }
