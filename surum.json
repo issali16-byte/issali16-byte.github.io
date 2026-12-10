@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  363,
+    "yama":  364,
     "sema":  "2026.12.10.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL363/IBY_ERP.exe",
-    "sha256":  "0544296af0b0f8d0c44f48b781b69e90c0b3011a1b10612a55554febf29e1e6f",
-    "boyut":  57984962,
-    "notlar":  "PL363: Uretim Cizelgesi - is merkezi kapasitesine gore plan (yalniz okur), termine yetisir mi, Gantt; bakim kapasiteden duser",
-    "tarih":  "2026-12-10 15:50"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL364/IBY_ERP.exe",
+    "sha256":  "e42d79b80a90865a562059f013fa46fe78ac332939083971332496a5b19d1c71",
+    "boyut":  57993642,
+    "notlar":  "PL364: Uretimden cikan mal nakle girer (mamul -\u003e Mamul Deposu, fasona gidecek -\u003e Fasona Gidecekler), depocu Nakil Kayitlari\u0027nda kabul eder; Fason Islemleri \u003e Fasona Gidecekler\u0027den irsaliyeyle gonderim",
+    "tarih":  "2026-12-10 16:16"
 }
