@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  370,
+    "yama":  371,
     "sema":  "2026.12.11.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL370/IBY_ERP.exe",
-    "sha256":  "ffafef098ffbf628463b67835df60b570d8677b74cc77e28d7a79fa7f65a983b",
-    "boyut":  58062824,
-    "notlar":  "PL370: Maliyet merkezinde personel gider hesabı (720/730/760/770), ay sonu üretim gideri fark fişi (722/732)",
-    "tarih":  "2026-12-11 11:32"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL371/IBY_ERP.exe",
+    "sha256":  "7f5e4fc7336ebc94992d4ac2f726f2ae6784a585853d3be9709154724563401d",
+    "boyut":  58070498,
+    "notlar":  "PL371: Bakım planları üretim çizelgesinde kapasiteden düşer (Gantt + Bakım sekmesi); atölyede yaklaşan bakım ve makine bakımda uyarısı",
+    "tarih":  "2026-12-11 14:38"
 }
