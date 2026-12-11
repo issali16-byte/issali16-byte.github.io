@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  369,
-    "sema":  "2026.12.11.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL369/IBY_ERP.exe",
-    "sha256":  "b8a49c190c82d79c37f953fe3ba7cb4875411b75ead2dee205050018b7c66d6d",
-    "boyut":  58055596,
-    "notlar":  "PL369: Stok hesabı kalem tipine göre (150/151/152/153, satılan mamul 620) - Finansallar \u003e Stok Hesapları",
-    "tarih":  "2026-12-11 10:24"
+    "yama":  370,
+    "sema":  "2026.12.11.2",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL370/IBY_ERP.exe",
+    "sha256":  "ffafef098ffbf628463b67835df60b570d8677b74cc77e28d7a79fa7f65a983b",
+    "boyut":  58062824,
+    "notlar":  "PL370: Maliyet merkezinde personel gider hesabı (720/730/760/770), ay sonu üretim gideri fark fişi (722/732)",
+    "tarih":  "2026-12-11 11:32"
 }
