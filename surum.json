@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  367,
-    "sema":  "2026.12.10.4",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL367/IBY_ERP.exe",
-    "sha256":  "6fd977233cf035ac94c74e65acb44574a4305562069b02527dbb3545468a35e2",
-    "boyut":  58003713,
-    "notlar":  "PL367: Iscilik + genel uretim gideri urun maliyetine (olculen sure x is merkezi TL/saat, 7/A 721/731), is emri detayinda Maliyet sekmesi. Sema degisti: Guncelleme Sihirbazi",
-    "tarih":  "2026-12-10 17:26"
+    "yama":  368,
+    "sema":  "2026.12.11.1",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL368/IBY_ERP.exe",
+    "sha256":  "c6e85e631987cf2fd88059e9da0b50d884e9c61e58de091610f0f700b96e6a19",
+    "boyut":  58029333,
+    "notlar":  "PL368: Ön maliyet (ürün ağacından standart maliyet), iş emri plan / gerçek sapması, ay sonu 720/730 - 721/731 farkı raporu",
+    "tarih":  "2026-12-11 09:22"
 }
