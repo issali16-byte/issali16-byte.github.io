@@ -81,6 +81,7 @@ body.genis #uygulama{max-width:1180px}
 .is-op{font-size:15px;font-weight:600}
 .is-uyari{font-size:14px;font-weight:600;color:var(--turuncu)}
 .is-uyari.kirmizi{color:var(--kirmizi)}
+.is-bakim{font-size:14px;font-weight:600;color:#6A1B9A}
 .etk2{color:var(--soluk);font-size:13px}
 .is-dugmeler{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:6px}
 .is-dugmeler .dugme{height:58px;font-size:17px}

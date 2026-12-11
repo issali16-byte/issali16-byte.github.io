@@ -319,10 +319,12 @@
   };
   function sepeteEkle(u) {
     if (!durum.sepet) yeniSepet('siparis');
+    // PL275: koli / palet barkodu okutulduysa çarpan kadar (1 Koli = 12 Adet); elle seçimde 1
+    var n = (u.okutma && u.okutma.carpan) ? u.okutma.carpan : 1;
     var var_ = durum.sepet.satirlar.filter(function (k) { return k.urun_id === u.id; })[0];
-    if (var_) var_.miktar += 1;
-    else durum.sepet.satirlar.push({ urun_id: u.id, ad: u.ad, kod: u.kod, birim: u.birim, fiyat: u.fiyat, kdv: u.kdv, stok: u.stok, miktar: 1, iskonto: 0 });
-    bildir(u.ad + ' eklendi');
+    if (var_) var_.miktar += n;
+    else durum.sepet.satirlar.push({ urun_id: u.id, ad: u.ad, kod: u.kod, birim: u.birim, fiyat: u.fiyat, kdv: u.kdv, stok: u.stok, miktar: n, iskonto: 0 });
+    bildir(u.ad + ' eklendi' + (n !== 1 ? ' (1 ' + (u.okutma.birim || 'koli') + ' = ' + sayi(n) + ' ' + (u.birim || '') + ')' : ''));
     fiyatYenile();
     if (durum.ekran === 'stok' && durum.param.sec) {          // sipariş ekranından açılan ürün seçici → geri dön
       durum.gecmis.pop(); durum.ekran = 'belge'; durum.param = {}; return ciz();
@@ -367,7 +369,12 @@
       var duran = v.kartlar.filter(function (x) { return x.op && x.op.durum === 'DURDU'; }).length;
       el('atolyeOzet').textContent = v.kartlar.length + ' iş · ' + calisan + ' çalışıyor · ' + duran + ' durdu · ' +
         new Date().toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
-      el('kartlar').innerHTML = v.kartlar.length ? v.kartlar.map(isKarti).join('') : '<div class="bos">Bu iş merkezinde açık iş yok.</div>';
+      var mb = v.merkez_bakim, serit = '';                              // PL372: seçili merkezde duran makine
+      var mbDuran = mb ? mb.acik.filter(function (b) { return b.durduruyor; }) : [];
+      if (mbDuran.length) serit = '<div class="hata" role="alert" style="grid-column:1/-1">🛠 ' + (mb.tumu_durdu ? 'Bu iş merkezinde makine ÇALIŞMIYOR' :
+        mbDuran.length + ' makine bakımda / arızalı') + ' — ' + h(mbDuran[0].no) + ' ' + h(mbDuran[0].tur.toLocaleLowerCase('tr-TR')) +
+        (mbDuran[0].makine ? ' (' + h(mbDuran[0].makine) + ')' : '') + '</div>';
+      el('kartlar').innerHTML = serit + (v.kartlar.length ? v.kartlar.map(isKarti).join('') : '<div class="bos">Bu iş merkezinde açık iş yok.</div>');
     }, function (e) { el('kartlar').innerHTML = '<div class="hata" role="alert">' + h(e.message) + '</div>'; });
   }
   function isKarti(x) {
@@ -381,6 +388,19 @@
         (op.calisma_dk || op.plan_dk ? ' · ' + sayi(op.calisma_dk) + ' dk' + (op.plan_dk ? ' / plan ' + sayi(op.plan_dk) : '') : '') +
         (op.operator ? ' · ' + h(op.operator) : '') + '</div>';
     }
+    var bk = x.bakim, bakimSatir = '';                                   // PL372: iş merkezindeki bakım
+    if (bk && bk.acik.length) {
+      var b0 = bk.acik[0];
+      bakimSatir += '<div class="is-uyari' + (b0.durduruyor ? ' kirmizi' : '') + '">🛠 Bakım: ' + h(b0.no) + ' ' +
+        h(b0.tur.toLocaleLowerCase('tr-TR')) + ' — ' + h(b0.durum) + (b0.makine ? ' (' + h(b0.makine) + ')' : '') +
+        (bk.acik.length > 1 ? ' · +' + (bk.acik.length - 1) + ' iş daha' : '') + '</div>';
+    }
+    if (bk && bk.yaklasan.length) {
+      var y0 = bk.yaklasan[0];
+      bakimSatir += '<div class="is-bakim">📅 Planlı bakım ' + (y0.bugun ? 'bugün' : h(y0.gun.slice(0, 5))) + ': ' + h(y0.makine) +
+        ' — ' + h(y0.ad) + (y0.makine_durur ? ' (makine durur' + (y0.dk ? ', ~' + sayi(y0.dk) + ' dk)' : ')') : '') +
+        (bk.yaklasan.length > 1 ? ' · +' + (bk.yaklasan.length - 1) + ' plan daha' : '') + '</div>';
+    }
     var dugmeler = (op && op.durum === 'DEVAM'
       ? '<button class="dugme turuncu-d" data-at="durdur" data-id="' + x.id + '">⏸ Durdur</button>'
       : '<button class="dugme yesil-d" data-at="basla" data-id="' + x.id + '"' + kapali + '>▶ ' + (op && op.durum === 'DURDU' ? 'Devam' : 'Başla') + '</button>') +
@@ -392,7 +412,7 @@
       '<div class="is-mamul">' + h(x.mamul_kodu) + ' — ' + h(x.mamul) + (x.musteri ? ' <span class="etk2">· ' + h(x.musteri) + '</span>' : '') + '</div>' +
       '<div class="is-miktar">Plan ' + sayi(x.miktar) + ' · Üretilen ' + sayi(x.uretilen) + ' · Kalan ' + sayi(x.kalan) + ' ' + h(x.birim) +
       (x.fire ? ' · Fire ' + sayi(x.fire) : '') + '</div>' + opSatir +
-      (x.neden ? '<div class="is-uyari ' + (x.hazir ? '' : 'kirmizi') + '">⚠ ' + h(x.neden) + '</div>' : '') +
+      (x.neden ? '<div class="is-uyari ' + (x.hazir ? '' : 'kirmizi') + '">⚠ ' + h(x.neden) + '</div>' : '') + bakimSatir +
       '<div class="is-dugmeler">' + dugmeler + '</div></div>';
   }
   function atolyeKart(id) { return ((durum.atolye || {}).kartlar || []).filter(function (x) { return x.id === id; })[0]; }
@@ -404,6 +424,9 @@
   function atolyeEylem(ad, id, b) {
     var x = atolyeKart(id); if (!x) return;
     var op = x.op;
+    if (ad === 'basla' && x.bakim && x.bakim.tumu_durdu && !confirm('Bu iş merkezindeki makine(ler) arıza / bakım nedeniyle duruyor:\n\n' +
+      x.bakim.acik.filter(function (b) { return b.durduruyor; }).map(function (b) { return '• ' + b.no + ' ' + b.tur.toLocaleLowerCase('tr-TR') + ' — ' + b.durum + (b.makine ? ' (' + b.makine + ')' : ''); }).join('\n') +
+      '\n\nYine de üretime başlansın mı?')) return;                       // PL372: uyarı, engel değil
     if (ad === 'basla') return atolyeGonder({ eylem: 'basla', op_id: op ? op.id : null, uretim_id: x.id, merkez_id: durum.atolye.merkez }, x.uretim_no + ' başladı', b);
     if (ad === 'bitir') {
       if (!confirm(x.uretim_no + ' — "' + (op.aciklama || 'Üretim') + '" tamamlansın mı?\nÇalışma süresi: ' + sayi(op.calisma_dk) + ' dk')) return;
