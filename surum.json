@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  373,
+    "yama":  374,
     "sema":  "2026.12.11.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL373/IBY_ERP.exe",
-    "sha256":  "cadecadcf1457112437064b8a425ce88b614824c91e52ab7b519a905b30cd50e",
-    "boyut":  56401217,
-    "notlar":  "Varsayilan sirket (tum bilgisayarlar ayni sirketle acilir); kurulumda ag sunucusu secimi duzeltildi",
-    "tarih":  "2026-12-13 21:46"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL374/IBY_ERP.exe",
+    "sha256":  "7e1dbe27788ba654f54d6c71e6f1914fa32592faf57db220ef4b13791b8da48e",
+    "boyut":  56405772,
+    "notlar":  "Siteden indiren program ornek fabrikayla acilir",
+    "tarih":  "2026-12-13 22:39"
 }
