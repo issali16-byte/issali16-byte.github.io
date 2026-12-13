@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  372,
+    "yama":  373,
     "sema":  "2026.12.11.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL372/IBY_ERP.exe",
-    "sha256":  "56d6178fb455893615c8aac74395d47cc8f94b89f0b2f245b43219949fbe607c",
-    "boyut":  58073408,
-    "notlar":  "PL372: Tablet atölyesinde bakım bilgisi - açık / planlı bakım satırı, duran makine uyarısı, Başla\u0027da onay",
-    "tarih":  "2026-12-11 14:54"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL373/IBY_ERP.exe",
+    "sha256":  "cadecadcf1457112437064b8a425ce88b614824c91e52ab7b519a905b30cd50e",
+    "boyut":  56401217,
+    "notlar":  "Varsayilan sirket (tum bilgisayarlar ayni sirketle acilir); kurulumda ag sunucusu secimi duzeltildi",
+    "tarih":  "2026-12-13 21:46"
 }
