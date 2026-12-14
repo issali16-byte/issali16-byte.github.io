@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  377,
-    "sema":  "2026.12.14.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL377/IBY_ERP.exe",
-    "sha256":  "9bc312ac70146ce4c47b199f9bea09a0d56cd9b89ce331a4d36220f817f26669",
-    "boyut":  58169458,
-    "notlar":  "PL377 Tasiyici bilgisi: kargo/ambar firmalari, sirket araclari, soforler; eksikse irsaliye kesilmez; sekmeli sevkiyat ve siparissiz irsaliye",
-    "tarih":  "2026-12-14 17:27"
+    "yama":  378,
+    "sema":  "2026.12.14.2",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL378/IBY_ERP.exe",
+    "sha256":  "2b68437d0b1ffef0e6b4d2767d35b9dad77875e73de297dc2a6f4f0004abfa0e",
+    "boyut":  56505316,
+    "notlar":  "Teslimat adresinde il, ilce ve posta kodu zorunlu (GIB); siparissiz irsaliye adres duzeni",
+    "tarih":  "2026-12-14 19:49"
 }
