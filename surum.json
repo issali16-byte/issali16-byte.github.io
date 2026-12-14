@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  376,
-    "sema":  "2026.12.11.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL376/IBY_ERP.exe",
-    "sha256":  "d903b27a4694ca8bfb1b58f4e1255a61ba20fabe3d28898410252e3c578029d0",
-    "boyut":  58105349,
-    "notlar":  "Kurulumda sirketin sunucusu secenegi, Yonetim \u003e Aga Ac, denemede ayni anda 3 kisi",
-    "tarih":  "2026-12-14 11:47"
+    "yama":  377,
+    "sema":  "2026.12.14.1",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL377/IBY_ERP.exe",
+    "sha256":  "9bc312ac70146ce4c47b199f9bea09a0d56cd9b89ce331a4d36220f817f26669",
+    "boyut":  58169458,
+    "notlar":  "PL377 Tasiyici bilgisi: kargo/ambar firmalari, sirket araclari, soforler; eksikse irsaliye kesilmez; sekmeli sevkiyat ve siparissiz irsaliye",
+    "tarih":  "2026-12-14 17:27"
 }
