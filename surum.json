@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  378,
+    "yama":  379,
     "sema":  "2026.12.14.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL378/IBY_ERP.exe",
-    "sha256":  "2b68437d0b1ffef0e6b4d2767d35b9dad77875e73de297dc2a6f4f0004abfa0e",
-    "boyut":  56505316,
-    "notlar":  "Teslimat adresinde il, ilce ve posta kodu zorunlu (GIB); siparissiz irsaliye adres duzeni",
-    "tarih":  "2026-12-14 19:49"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL379/IBY_ERP.exe",
+    "sha256":  "03238a79ca1e5ad3fd2c46ddc0143d3006f1278cbeed4f18478ff154e12be1c8",
+    "boyut":  56503773,
+    "notlar":  "Yavas bilgisayarda giris sonrasi pencere hatasi duzeltildi",
+    "tarih":  "2026-12-14 21:25"
 }
