@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  380,
+    "yama":  381,
     "sema":  "2026.12.14.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL380/IBY_ERP.exe",
-    "sha256":  "759a7a2fc8ab4d016c3c1fe4d42bb70ab0d7b1cdcd65b381474324ed354e74cf",
-    "boyut":  56514509,
-    "notlar":  "Acik programlara yeni surum bildirimi; guncelleme sihirbazinda bagli kullanicilar",
-    "tarih":  "2026-12-14 21:51"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL381/IBY_ERP.exe",
+    "sha256":  "ecea0ecff6892f7ae9bd6d33b6d06b4be07b764c375139b4b03ab28f24eeced2",
+    "boyut":  56517038,
+    "notlar":  "Sunucuya ulasilamayinca baska veritabanina gecmez; yedek IP denenir",
+    "tarih":  "2026-12-14 22:58"
 }
