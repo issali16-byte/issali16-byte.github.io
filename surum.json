@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  375,
+    "yama":  376,
     "sema":  "2026.12.11.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL375/IBY_ERP.exe",
-    "sha256":  "5c4fb8b217057b153acbe48dd8d13a3197ab0c607649509b02e68991ec8cb691",
-    "boyut":  56408727,
-    "notlar":  "Ag kurulum klasoru: diger bilgisayarlar sunucudan sorusuz kurar",
-    "tarih":  "2026-12-14 00:25"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL376/IBY_ERP.exe",
+    "sha256":  "d903b27a4694ca8bfb1b58f4e1255a61ba20fabe3d28898410252e3c578029d0",
+    "boyut":  58105349,
+    "notlar":  "Kurulumda sirketin sunucusu secenegi, Yonetim \u003e Aga Ac, denemede ayni anda 3 kisi",
+    "tarih":  "2026-12-14 11:47"
 }
