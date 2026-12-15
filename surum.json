@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  387,
+    "yama":  388,
     "sema":  "2026.12.15.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL387/IBY_ERP.exe",
-    "sha256":  "71d0a52471d88c0e0bc525eb67567f983d1b47b13c4e8af80970410c70063d5b",
-    "boyut":  61925114,
-    "notlar":  "PL387 Ambalaj (koli/kasa/palet) etiketi: irsaliyeden gonderen/alici/adres/koli x/n/barkod, 100x100, 100x150, A4",
-    "tarih":  "2026-12-15 15:46"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL388/IBY_ERP.exe",
+    "sha256":  "b50a5650106c933ac13df89684bbc79a6b2b356cdac5c8538d6b39833e6e0916",
+    "boyut":  61930161,
+    "notlar":  "PL388 Ambalaj etiketi firmanin etiket duzeninde: logo, gonderi sekli, ALICI BILGILERI, gonderi turu/adet, odeme, kargo takip no; tek olcu 100x150",
+    "tarih":  "2026-12-15 16:23"
 }
