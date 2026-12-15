@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  385,
+    "yama":  386,
     "sema":  "2026.12.15.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL385/IBY_ERP.exe",
-    "sha256":  "1819e11475bea269f29940b91d83a153701e9b729410fdfb3c5dc62772308049",
-    "boyut":  61893653,
-    "notlar":  "PL385 Sistem durum raporu (gunde bir, yalniz sistem bilgisi, yonetici kapatabilir), SQL 2025 Express 50 GB siniri",
-    "tarih":  "2026-12-15 10:22"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL386/IBY_ERP.exe",
+    "sha256":  "fb26757dda2903f9b01c474441a00393cfb0a90f664d3a665006331f0b3a1b04",
+    "boyut":  61904372,
+    "notlar":  "PL386 Mobil tunel otomatigi: Otomatik adres al (firmaadi.ibyerp.com), 7/24 gorev yeni adresi alir",
+    "tarih":  "2026-12-15 11:09"
 }
