@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  386,
+    "yama":  387,
     "sema":  "2026.12.15.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL386/IBY_ERP.exe",
-    "sha256":  "fb26757dda2903f9b01c474441a00393cfb0a90f664d3a665006331f0b3a1b04",
-    "boyut":  61904372,
-    "notlar":  "PL386 Mobil tunel otomatigi: Otomatik adres al (firmaadi.ibyerp.com), 7/24 gorev yeni adresi alir",
-    "tarih":  "2026-12-15 11:09"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL387/IBY_ERP.exe",
+    "sha256":  "71d0a52471d88c0e0bc525eb67567f983d1b47b13c4e8af80970410c70063d5b",
+    "boyut":  61925114,
+    "notlar":  "PL387 Ambalaj (koli/kasa/palet) etiketi: irsaliyeden gonderen/alici/adres/koli x/n/barkod, 100x100, 100x150, A4",
+    "tarih":  "2026-12-15 15:46"
 }
