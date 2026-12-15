@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  384,
+    "yama":  385,
     "sema":  "2026.12.15.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL384/IBY_ERP.exe",
-    "sha256":  "896b5a771e132e3afb91af2dbcb1b72762221e5ebc94e7ea35bf3b713cc2b863",
-    "boyut":  61878137,
-    "notlar":  "PL384 Veritabani buyuklugu ve SQL Express 10 GB siniri uyarisi",
-    "tarih":  "2026-12-15 09:51"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL385/IBY_ERP.exe",
+    "sha256":  "1819e11475bea269f29940b91d83a153701e9b729410fdfb3c5dc62772308049",
+    "boyut":  61893653,
+    "notlar":  "PL385 Sistem durum raporu (gunde bir, yalniz sistem bilgisi, yonetici kapatabilir), SQL 2025 Express 50 GB siniri",
+    "tarih":  "2026-12-15 10:22"
 }
