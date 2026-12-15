@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  381,
-    "sema":  "2026.12.14.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL381/IBY_ERP.exe",
-    "sha256":  "ecea0ecff6892f7ae9bd6d33b6d06b4be07b764c375139b4b03ab28f24eeced2",
-    "boyut":  56517038,
-    "notlar":  "Sunucuya ulasilamayinca baska veritabanina gecmez; yedek IP denenir",
-    "tarih":  "2026-12-14 22:58"
+    "yama":  382,
+    "sema":  "2026.12.15.1",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL382/IBY_ERP.exe",
+    "sha256":  "75b8ec508a56292b991ed83083d34f838145473393ec7951dfbfc57236e13e98",
+    "boyut":  58214216,
+    "notlar":  "PL382 Musteri teslimat adresleri, Teslimat Kodu, fiili sevk tarihi ve saati",
+    "tarih":  "2026-12-15 08:54"
 }
