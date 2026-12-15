@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  383,
+    "yama":  384,
     "sema":  "2026.12.15.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL383/IBY_ERP.exe",
-    "sha256":  "a615b7da44c9cb17d0f2760f561c2d1d9e5946fd59218accd801a6072567c681",
-    "boyut":  61871378,
-    "notlar":  "PL383 Satis siparisinde Teslimat Kodu",
-    "tarih":  "2026-12-15 09:16"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL384/IBY_ERP.exe",
+    "sha256":  "896b5a771e132e3afb91af2dbcb1b72762221e5ebc94e7ea35bf3b713cc2b863",
+    "boyut":  61878137,
+    "notlar":  "PL384 Veritabani buyuklugu ve SQL Express 10 GB siniri uyarisi",
+    "tarih":  "2026-12-15 09:51"
 }
