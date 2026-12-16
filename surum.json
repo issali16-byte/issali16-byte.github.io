@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  388,
+    "yama":  389,
     "sema":  "2026.12.15.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL388/IBY_ERP.exe",
-    "sha256":  "b50a5650106c933ac13df89684bbc79a6b2b356cdac5c8538d6b39833e6e0916",
-    "boyut":  61930161,
-    "notlar":  "PL388 Ambalaj etiketi firmanin etiket duzeninde: logo, gonderi sekli, ALICI BILGILERI, gonderi turu/adet, odeme, kargo takip no; tek olcu 100x150",
-    "tarih":  "2026-12-15 16:23"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL389/IBY_ERP.exe",
+    "sha256":  "490176c1235db95335e29714bde6533b631741bdc14d7fa7548a6bdebc7b1759",
+    "boyut":  61930309,
+    "notlar":  "PL389: ambalaj etiketinde sirket bilgileri ve icerik yazisi buyudu",
+    "tarih":  "2026-12-16 10:20"
 }
