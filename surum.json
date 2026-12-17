@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  390,
+    "yama":  391,
     "sema":  "2026.12.15.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL390/IBY_ERP.exe",
-    "sha256":  "f5875d66cf4b6f31f255202cabca47d7635c024af86c035da359e04b73b49939",
-    "boyut":  61936678,
-    "notlar":  "PL390: sureli lisans altyapisi - 30 gun once uyari, 15 gun ek sure",
-    "tarih":  "2026-12-16 12:07"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL391/IBY_ERP.exe",
+    "sha256":  "dbeec8f11bace44677125f04936fa8fc4e33e9dca5677b4d2abf7e1bcef159f9",
+    "boyut":  61936807,
+    "notlar":  "PL391: Bobin Listesinde uretimdeki bobin Uretim Deposunda gorunur",
+    "tarih":  "2026-12-17 11:13"
 }
