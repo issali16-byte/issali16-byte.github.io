@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  392,
+    "yama":  393,
     "sema":  "2026.12.15.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL392/IBY_ERP.exe",
-    "sha256":  "5d39173cfb7aebcd5381857036693d5b23e06c72e6095f46328178ef69acf61b",
-    "boyut":  61938712,
-    "notlar":  "PL392: Malzeme fisinde raf listesi secili depodan, yazarak aranir",
-    "tarih":  "2026-12-17 11:37"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL393/IBY_ERP.exe",
+    "sha256":  "f07b3ed17c6e15a9c79a09b4f5f55bb4cd313bc09b6efb7094b2d48a377b9e23",
+    "boyut":  61938569,
+    "notlar":  "PL393: Malzeme fisinde birim karttan dolu gelir",
+    "tarih":  "2026-12-17 12:34"
 }
