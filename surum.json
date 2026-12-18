@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  395,
+    "yama":  396,
     "sema":  "2026.12.18.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL395/IBY_ERP.exe",
-    "sha256":  "1d3ca95cae7ed99527d3b3b84f70b2b9ebb69274be91c80cfff4e85cf607dd14",
-    "boyut":  61963781,
-    "notlar":  "PL395: Kalite kapilari (yeni urun, baslangic, proses, final) ve Uretim Cikisi Onayi ekrani",
-    "tarih":  "2026-12-18 11:00"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL396/IBY_ERP.exe",
+    "sha256":  "2dff20825c865f5ce94a23279df2ee547d9cc357b8a47948642f108160f5a85a",
+    "boyut":  61972303,
+    "notlar":  "PL396: Arka kapilar kapandi - barkod giris ve satis iadesi kaliteden, cikislar malzeme fisiyle, fason donusu ve depolar arasi transfer depocu onayiyla",
+    "tarih":  "2026-12-18 11:31"
 }
