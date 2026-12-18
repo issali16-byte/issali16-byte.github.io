@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  393,
+    "yama":  394,
     "sema":  "2026.12.15.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL393/IBY_ERP.exe",
-    "sha256":  "f07b3ed17c6e15a9c79a09b4f5f55bb4cd313bc09b6efb7094b2d48a377b9e23",
-    "boyut":  61938569,
-    "notlar":  "PL393: Malzeme fisinde birim karttan dolu gelir",
-    "tarih":  "2026-12-17 12:34"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL394/IBY_ERP.exe",
+    "sha256":  "f5511d76cfcc91fa39e84e237c0b4ba37b6da8afbef3178c23a75f886a515833",
+    "boyut":  61942534,
+    "notlar":  "PL394: Mal kabul kalite ve depocu onayiyla stoga girer, etiket bas donmasi, recete fire payi duzeltmesi",
+    "tarih":  "2026-12-18 10:24"
 }
