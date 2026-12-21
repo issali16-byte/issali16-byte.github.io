@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  399,
-    "sema":  "2026.12.21.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL399/IBY_ERP.exe",
-    "sha256":  "eb0ecf0e707e736fd48d499a27818e00fe782f3a6059032dd2934b69ec3d67f5",
-    "boyut":  61999438,
-    "notlar":  "PL399: MRP hesap gecmisi - son 5 hesap saklanir, eski sonuc acilip gorulur (sema degisti, Guncelleme Sihirbazi)",
-    "tarih":  "2026-12-21 11:29"
+    "yama":  400,
+    "sema":  "2026.12.21.2",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL400/IBY_ERP.exe",
+    "sha256":  "70866a11486d375238cf6d45ede2a164b822356555d937e68f8ca2604856920e",
+    "boyut":  62010989,
+    "notlar":  "PL400: Uretim cizelgesi atolyeye gonderilir - atolye ve tablet isleri plan sirasiyla gorur",
+    "tarih":  "2026-12-21 14:17"
 }
