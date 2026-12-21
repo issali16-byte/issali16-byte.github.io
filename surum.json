@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  398,
-    "sema":  "2026.12.18.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL398/IBY_ERP.exe",
-    "sha256":  "e2e2e8463e2857c7a35698422bd3f1e6746ebda0cdcb2f4f3581a91396107b3a",
-    "boyut":  61989408,
-    "notlar":  "PL398: Bobin kagidinin maliyeti is emrine ve muhasebeye (kalan giriste)",
-    "tarih":  "2026-12-21 10:21"
+    "yama":  399,
+    "sema":  "2026.12.21.1",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL399/IBY_ERP.exe",
+    "sha256":  "eb0ecf0e707e736fd48d499a27818e00fe782f3a6059032dd2934b69ec3d67f5",
+    "boyut":  61999438,
+    "notlar":  "PL399: MRP hesap gecmisi - son 5 hesap saklanir, eski sonuc acilip gorulur (sema degisti, Guncelleme Sihirbazi)",
+    "tarih":  "2026-12-21 11:29"
 }
