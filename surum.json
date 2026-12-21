@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  400,
-    "sema":  "2026.12.21.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL400/IBY_ERP.exe",
-    "sha256":  "70866a11486d375238cf6d45ede2a164b822356555d937e68f8ca2604856920e",
-    "boyut":  62010989,
-    "notlar":  "PL400: Uretim cizelgesi atolyeye gonderilir - atolye ve tablet isleri plan sirasiyla gorur",
-    "tarih":  "2026-12-21 14:17"
+    "yama":  401,
+    "sema":  "2026.12.21.3",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL401/IBY_ERP.exe",
+    "sha256":  "6e2311fb72b392bbe2ac7682e150b155482447a9996adc25366d01f5fdf3195a",
+    "boyut":  62024187,
+    "notlar":  "PL401: Alternatif is merkezi - cizelge isi en erken bitiren makineye koyar, atolyede alternatif makinede baslatilir",
+    "tarih":  "2026-12-21 14:34"
 }
