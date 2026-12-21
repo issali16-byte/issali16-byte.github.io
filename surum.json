@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  397,
+    "yama":  398,
     "sema":  "2026.12.18.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL397/IBY_ERP.exe",
-    "sha256":  "b389688e7f1f9bbefb2e26549a15c71067f81d5d896e90f15b735391e7f1afcc",
-    "boyut":  61985865,
-    "notlar":  "PL397: Mal kabul basliklari duzeldi; Depo Bildirimleri Depo Yonetimi altinda; is emrinde bobin kagidi depodan bobin bobin secilip verilir",
-    "tarih":  "2026-12-21 09:34"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL398/IBY_ERP.exe",
+    "sha256":  "e2e2e8463e2857c7a35698422bd3f1e6746ebda0cdcb2f4f3581a91396107b3a",
+    "boyut":  61989408,
+    "notlar":  "PL398: Bobin kagidinin maliyeti is emrine ve muhasebeye (kalan giriste)",
+    "tarih":  "2026-12-21 10:21"
 }
