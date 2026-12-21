@@ -411,7 +411,10 @@
       (x.termin ? '<span class="' + (/gecikti/.test(x.termin_metni) ? 'kirmizi' : 'etk2') + '">Termin ' + h(x.termin) + ' (' + h(x.termin_metni) + ')</span>' : '') + '</div>' +
       '<div class="is-mamul">' + h(x.mamul_kodu) + ' — ' + h(x.mamul) + (x.musteri ? ' <span class="etk2">· ' + h(x.musteri) + '</span>' : '') + '</div>' +
       '<div class="is-miktar">Plan ' + sayi(x.miktar) + ' · Üretilen ' + sayi(x.uretilen) + ' · Kalan ' + sayi(x.kalan) + ' ' + h(x.birim) +
-      (x.fire ? ' · Fire ' + sayi(x.fire) : '') + '</div>' + opSatir +
+      (x.fire ? ' · Fire ' + sayi(x.fire) : '') + '</div>' +
+      (x.plan_sira ? '<div class="is-plan' + (x.plan_geride ? ' kirmizi' : '') + '">📆 Plan sırası ' + h(x.plan_sira) +   // PL400
+        (x.plan_bas && x.plan_bit ? ' · ' + h(x.plan_bas.slice(0, 5)) + ' – ' + h(x.plan_bit.slice(0, 5)) : '') +
+        (x.plan_geride ? ' · planın gerisinde' : '') + '</div>' : '') + opSatir +
       (x.neden ? '<div class="is-uyari ' + (x.hazir ? '' : 'kirmizi') + '">⚠ ' + h(x.neden) + '</div>' : '') + bakimSatir +
       '<div class="is-dugmeler">' + dugmeler + '</div></div>';
   }
