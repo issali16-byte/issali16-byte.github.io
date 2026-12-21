@@ -386,7 +386,9 @@
         h(op.aciklama || 'Üretim') + (op.merkez ? ' (' + h(op.merkez) + ')' : '') + ' · ' + h(od) +
         (op.durum === 'DURDU' && op.durus_nedeni ? ': ' + h(op.durus_nedeni) : '') +
         (op.calisma_dk || op.plan_dk ? ' · ' + sayi(op.calisma_dk) + ' dk' + (op.plan_dk ? ' / plan ' + sayi(op.plan_dk) : '') : '') +
-        (op.operator ? ' · ' + h(op.operator) : '') + '</div>';
+        (op.operator ? ' · ' + h(op.operator) : '') + '</div>' +
+        (op.alternatif_asil ? '<div class="is-bakim">🔁 Alternatif merkez: asıl ' + h(op.alternatif_asil) +   // PL401
+          ' — başlatınca operasyon bu merkeze geçer</div>' : '');
     }
     var bk = x.bakim, bakimSatir = '';                                   // PL372: iş merkezindeki bakım
     if (bk && bk.acik.length) {
