@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  401,
-    "sema":  "2026.12.21.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL401/IBY_ERP.exe",
-    "sha256":  "6e2311fb72b392bbe2ac7682e150b155482447a9996adc25366d01f5fdf3195a",
-    "boyut":  62024187,
-    "notlar":  "PL401: Alternatif is merkezi - cizelge isi en erken bitiren makineye koyar, atolyede alternatif makinede baslatilir",
-    "tarih":  "2026-12-21 14:34"
+    "yama":  402,
+    "sema":  "2026.12.21.4",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL402/IBY_ERP.exe",
+    "sha256":  "0c13907036cfb7b9a7a95ebc8fe9f26a1a071c48f84c570f8738c0759f0475a7",
+    "boyut":  62041108,
+    "notlar":  "PL402: Yeniden isleme is emri - kusurlu urun ayni partiyle tekrar islenir, NCR\u0027den acilir",
+    "tarih":  "2026-12-21 14:49"
 }
