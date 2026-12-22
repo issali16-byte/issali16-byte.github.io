@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  402,
+    "yama":  403,
     "sema":  "2026.12.21.4",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL402/IBY_ERP.exe",
-    "sha256":  "0c13907036cfb7b9a7a95ebc8fe9f26a1a071c48f84c570f8738c0759f0475a7",
-    "boyut":  62041108,
-    "notlar":  "PL402: Yeniden isleme is emri - kusurlu urun ayni partiyle tekrar islenir, NCR\u0027den acilir",
-    "tarih":  "2026-12-21 14:49"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL403/IBY_ERP.exe",
+    "sha256":  "1df8eee18087e309e07e16b4a86d58ae829b92392e5c436a7bb1a46e0cfe9768",
+    "boyut":  62041183,
+    "notlar":  "PL403 makine lisansi kaybolmaz",
+    "tarih":  "2026-12-22 14:15"
 }
