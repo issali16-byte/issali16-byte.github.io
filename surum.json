@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  403,
+    "yama":  405,
     "sema":  "2026.12.21.4",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL403/IBY_ERP.exe",
-    "sha256":  "1df8eee18087e309e07e16b4a86d58ae829b92392e5c436a7bb1a46e0cfe9768",
-    "boyut":  62041183,
-    "notlar":  "PL403 makine lisansi kaybolmaz",
-    "tarih":  "2026-12-22 14:15"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL405/IBY_ERP.exe",
+    "sha256":  "123389237a125da04d15d07431e57261b9d1a20a58ee8ad2ea393f6efc5f80f9",
+    "boyut":  62053619,
+    "notlar":  "Kasa islemleri yenilendi: tarih secimi, ortaktan para girisi, bankaya yatirilan ve cekilen, tahsilat ve tediye makbuzu, cekin kasaya tahsili. Fatura odeme durumu tahsilattan kendiliginden gelir. Faturada yaziyla tutar duzeltildi.",
+    "tarih":  "2026-12-25 15:30"
 }
