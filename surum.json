@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  410,
+    "yama":  411,
     "sema":  "2026.12.25.5",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL410/IBY_ERP.exe",
-    "sha256":  "547b6e3768e7147a1b5afdd398e1bd65607ea219f46b41a15d7391c79bb9d9a6",
-    "boyut":  62193099,
-    "notlar":  "Tedarikci teklifleri: fiyatlari yan yana karsilastirin, secimden siparis acin. Butce / Gerceklesen: yillik hedefleri girin, muhasebeyle ay ay karsilastirin.",
-    "tarih":  "2026-12-25 17:39"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL411/IBY_ERP.exe",
+    "sha256":  "beb0d94fdc2459c03bc6ff6eabf0518f29f0ebdf47803826c5a30f1e1666cc99",
+    "boyut":  56862849,
+    "notlar":  "Gorunum duzeltmeleri: tablo basliklari, Butce ekraninda uzun hesap adlari, Tedarikci Teklifleri\u0027nde fiyat yazimi ve ayni urun uyarisi.",
+    "tarih":  "2026-12-25 23:02"
 }
