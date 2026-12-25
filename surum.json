@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  412,
+    "yama":  413,
     "sema":  "2026.12.25.5",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL412/IBY_ERP.exe",
-    "sha256":  "6d0434b14d13121bcc3e046a626e0c7931aa94eb2202224c9cf39a3de6e36086",
-    "boyut":  56866501,
-    "notlar":  "Butun pencereler ve tablolar ayni gorunumde: acik mavi zemin, beyaz baslik, acik gri tablo basligi, mavi dugmeler",
-    "tarih":  "2026-12-25 23:38"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL413/IBY_ERP.exe",
+    "sha256":  "a11b2b8a470a2caceb7c54c6f011ae18a4ef06e82d40f9579063f34150d629a6",
+    "boyut":  56872911,
+    "notlar":  "Tum ekranlar ayni gorunumde, lisans ve kurulum pencereleri yenilendi, fatura kalem basliklari hizalandi, ekran duzeltmeleri yapildi",
+    "tarih":  "2026-12-26 00:17"
 }
