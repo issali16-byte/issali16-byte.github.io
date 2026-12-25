@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  405,
-    "sema":  "2026.12.21.4",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL405/IBY_ERP.exe",
-    "sha256":  "123389237a125da04d15d07431e57261b9d1a20a58ee8ad2ea393f6efc5f80f9",
-    "boyut":  62053619,
-    "notlar":  "Kasa islemleri yenilendi: tarih secimi, ortaktan para girisi, bankaya yatirilan ve cekilen, tahsilat ve tediye makbuzu, cekin kasaya tahsili. Fatura odeme durumu tahsilattan kendiliginden gelir. Faturada yaziyla tutar duzeltildi.",
-    "tarih":  "2026-12-25 15:30"
+    "yama":  406,
+    "sema":  "2026.12.25.1",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL406/IBY_ERP.exe",
+    "sha256":  "f0e2bb21abb86d8fdb77819f76e3b1abbc08f999c4b9b679317d82edbe53def7",
+    "boyut":  62082078,
+    "notlar":  "Nakit akis tahmini: gun, hafta ya da ay ay ne girecek, ne cikacak, para nerede yetmeyecek. Kira ve kredi taksiti gibi odemeler planli olarak girilir.",
+    "tarih":  "2026-12-25 16:31"
 }
