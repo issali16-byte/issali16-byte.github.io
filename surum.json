@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  408,
-    "sema":  "2026.12.25.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL408/IBY_ERP.exe",
-    "sha256":  "b8b3aa9c1d4e51a49e0bad94868b503e5a41b8ee5e6c1c2fc8bdc854c5bb44c6",
-    "boyut":  62122796,
-    "notlar":  "Belgelere dosya ekleme: fatura, siparis, irsaliye, kasa, musteri ve tedarikciye PDF, resim, Word ya da Excel eklenir.",
-    "tarih":  "2026-12-25 16:59"
+    "yama":  410,
+    "sema":  "2026.12.25.5",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL410/IBY_ERP.exe",
+    "sha256":  "547b6e3768e7147a1b5afdd398e1bd65607ea219f46b41a15d7391c79bb9d9a6",
+    "boyut":  62193099,
+    "notlar":  "Tedarikci teklifleri: fiyatlari yan yana karsilastirin, secimden siparis acin. Butce / Gerceklesen: yillik hedefleri girin, muhasebeyle ay ay karsilastirin.",
+    "tarih":  "2026-12-25 17:39"
 }
