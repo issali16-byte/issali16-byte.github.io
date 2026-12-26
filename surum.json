@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  418,
-    "sema":  "2026.12.26.4",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL418/IBY_ERP.exe",
-    "sha256":  "65296f9cb0f76cdcae137bce6d812bf8b746055764e1b4cd5d139f248b37ba20",
-    "boyut":  57064636,
-    "notlar":  "Ihracat bedeli takibi (180 gun uyarisi) ve ihracat dosyasi karliligi",
-    "tarih":  "2026-12-26 19:42"
+    "yama":  419,
+    "sema":  "2026.12.26.5",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL419/IBY_ERP.exe",
+    "sha256":  "217c8e8e3984db0b9f4320fefd97e16141fae83ed90b869593d6efdbe30dab6d",
+    "boyut":  57093054,
+    "notlar":  "Akreditif takibi, ihracat evrak listesi, nakliyeciye yukleme talimati ve mense bilgi formu",
+    "tarih":  "2026-12-26 20:08"
 }
