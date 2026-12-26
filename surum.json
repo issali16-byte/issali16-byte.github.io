@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  417,
-    "sema":  "2026.12.26.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL417/IBY_ERP.exe",
-    "sha256":  "c30de7041f0252783c490bd82517c3113afe3669b454f8eff419b506247f9de3",
-    "boyut":  57029000,
-    "notlar":  "Ihracat dosyasi, Ingilizce proforma / fatura / ceki listesi ve siparis formu, urun kartinda GTIP ve brut agirlik",
-    "tarih":  "2026-12-26 19:20"
+    "yama":  418,
+    "sema":  "2026.12.26.4",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL418/IBY_ERP.exe",
+    "sha256":  "65296f9cb0f76cdcae137bce6d812bf8b746055764e1b4cd5d139f248b37ba20",
+    "boyut":  57064636,
+    "notlar":  "Ihracat bedeli takibi (180 gun uyarisi) ve ihracat dosyasi karliligi",
+    "tarih":  "2026-12-26 19:42"
 }
