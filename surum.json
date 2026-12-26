@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  414,
-    "sema":  "2026.12.25.5",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL414/IBY_ERP.exe",
-    "sha256":  "2382c08fe46c04b243723cf0a9bb3504028d7d7ac04ecf8f9b3aecd45407fa25",
-    "boyut":  56874886,
-    "notlar":  "Malzeme giris ve cikis fisinde depo artik elle secilir, secilmeden kaydedilmez",
-    "tarih":  "2026-12-26 00:40"
+    "yama":  415,
+    "sema":  "2026.12.26.1",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL415/IBY_ERP.exe",
+    "sha256":  "c55b7aab346f4c694b76ab4860ec33b0fa67c5f1280850fe1bd6ff979031a4eb",
+    "boyut":  56926301,
+    "notlar":  "Yeni Dis Ticaret menusu: ithalat dosyasi, navlun / sigorta / gumruk gibi masraflarin urun maliyetine dagitilmasi, tahmini ve gerceklesen masraf karsilastirmasi",
+    "tarih":  "2026-12-26 18:27"
 }
