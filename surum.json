@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  416,
-    "sema":  "2026.12.26.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL416/IBY_ERP.exe",
-    "sha256":  "e69d057e76bec6ef55fe7bf05e2b4737d6e3519fba7364d2407613b3078aa0e4",
-    "boyut":  56964004,
-    "notlar":  "Ithalat dosyasina yurt disi avans, yoldaki mal ve gumruk KDV\u0027si eklendi; gumruk KDV\u0027si KDV raporuna ve indirilecek KDV listesine kendiliginden gelir",
-    "tarih":  "2026-12-26 18:50"
+    "yama":  417,
+    "sema":  "2026.12.26.3",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL417/IBY_ERP.exe",
+    "sha256":  "c30de7041f0252783c490bd82517c3113afe3669b454f8eff419b506247f9de3",
+    "boyut":  57029000,
+    "notlar":  "Ihracat dosyasi, Ingilizce proforma / fatura / ceki listesi ve siparis formu, urun kartinda GTIP ve brut agirlik",
+    "tarih":  "2026-12-26 19:20"
 }
