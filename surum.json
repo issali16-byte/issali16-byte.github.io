@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  421,
+    "yama":  422,
     "sema":  "2026.12.26.5",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL421/IBY_ERP.exe",
-    "sha256":  "fc997ca1e00ab74fe1726ba9be7fcfadebcd7264220eb3d2c7a3642fa2c7ccb0",
-    "boyut":  57111423,
-    "notlar":  "Irsaliyeden kesilen ihracat faturasi KDV\u0027siz; emin olunamayan durumda program sorar",
-    "tarih":  "2026-12-27 00:12"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL422/IBY_ERP.exe",
+    "sha256":  "4c8d216359452d59adf5d1811d017e52b35884872ab0ff943b2b37e7eddbc920",
+    "boyut":  57127337,
+    "notlar":  "Kurulu ornek fabrikaya dis ticaret islemleri eklenebilir",
+    "tarih":  "2026-12-27 00:58"
 }
