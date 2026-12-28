@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  425,
+    "yama":  426,
     "sema":  "2026.12.28.3",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL425/IBY_ERP.exe",
-    "sha256":  "ec6690839d2efc039997514bc052c5d1e6ecdc1ca11dc85988499bb6dba13f14",
-    "boyut":  62496145,
-    "notlar":  "PL425: Ithalatta varis ve ardiye uyarisi, dovizli tahmini masraf, nakit akis ve raporlarda dis ticaret",
-    "tarih":  "2026-12-28 10:32"
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL426/IBY_ERP.exe",
+    "sha256":  "8490c58ae42e6f7070a927c3353a7b65627866899b05af6210aadbd8be05b6cc",
+    "boyut":  62506506,
+    "notlar":  "PL426: Ornek fabrikaya yeni ithalat ve ihracat ornekleri; ithalat listesi duzeni",
+    "tarih":  "2026-12-28 11:06"
 }
