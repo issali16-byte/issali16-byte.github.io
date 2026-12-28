@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  422,
-    "sema":  "2026.12.26.5",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL422/IBY_ERP.exe",
-    "sha256":  "4c8d216359452d59adf5d1811d017e52b35884872ab0ff943b2b37e7eddbc920",
-    "boyut":  57127337,
-    "notlar":  "Kurulu ornek fabrikaya dis ticaret islemleri eklenebilir",
-    "tarih":  "2026-12-27 00:58"
+    "yama":  423,
+    "sema":  "2026.12.28.1",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL423/IBY_ERP.exe",
+    "sha256":  "a84a8ab641c6136621b7167daa300256f4a953eaf231d495ee494250d8941d93",
+    "boyut":  62470922,
+    "notlar":  "PL423: Ithalatta parti parti gelen mal, kalan yolda bekler; gumruk vergisi odemesi",
+    "tarih":  "2026-12-28 09:58"
 }
