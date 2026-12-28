@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  423,
-    "sema":  "2026.12.28.1",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL423/IBY_ERP.exe",
-    "sha256":  "a84a8ab641c6136621b7167daa300256f4a953eaf231d495ee494250d8941d93",
-    "boyut":  62470922,
-    "notlar":  "PL423: Ithalatta parti parti gelen mal, kalan yolda bekler; gumruk vergisi odemesi",
-    "tarih":  "2026-12-28 09:58"
+    "yama":  424,
+    "sema":  "2026.12.28.2",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL424/IBY_ERP.exe",
+    "sha256":  "5c80dfc0037d18e2860017999a4fd50f3a130f944a503ec8fcb892408b898333",
+    "boyut":  62483870,
+    "notlar":  "PL424: Ihracat KDV beyannamesinde tam istisna olarak kapanma ayinda gorunur; ihracat listesi",
+    "tarih":  "2026-12-28 10:19"
 }
