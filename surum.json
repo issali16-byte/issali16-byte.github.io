@@ -1,10 +1,10 @@
 {
     "surum":  "2.2",
-    "yama":  424,
-    "sema":  "2026.12.28.2",
-    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL424/IBY_ERP.exe",
-    "sha256":  "5c80dfc0037d18e2860017999a4fd50f3a130f944a503ec8fcb892408b898333",
-    "boyut":  62483870,
-    "notlar":  "PL424: Ihracat KDV beyannamesinde tam istisna olarak kapanma ayinda gorunur; ihracat listesi",
-    "tarih":  "2026-12-28 10:19"
+    "yama":  425,
+    "sema":  "2026.12.28.3",
+    "exe_url":  "https://github.com/issali16-byte/iby-erp-surumler/releases/download/v2.2-PL425/IBY_ERP.exe",
+    "sha256":  "ec6690839d2efc039997514bc052c5d1e6ecdc1ca11dc85988499bb6dba13f14",
+    "boyut":  62496145,
+    "notlar":  "PL425: Ithalatta varis ve ardiye uyarisi, dovizli tahmini masraf, nakit akis ve raporlarda dis ticaret",
+    "tarih":  "2026-12-28 10:32"
 }
