@@ -5,8 +5,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IBY ERP — Türkçe ERP, Depo ve Stok Programı | 30 Gün Ücretsiz Deneme</title>
-<meta name="description" content="IBY ERP: KOBİ'ler için yerli ERP programı. Stok takip, depo yönetimi, lojistik ve sevkiyat, üretim (MRP), bakım, satış, satınalma, finans ve e-belge tek programda. Windows için 30 gün ücretsiz deneme.">
-<meta name="keywords" content="ERP programı, ERP yazılımı, depo programı, stok programı, stok takip programı, depo yönetim programı, lojistik programı, sevkiyat programı, irsaliye programı, üretim takip programı, MRP programı, muhasebe programı, ön muhasebe, KOBİ ERP, yerli ERP, Türkçe ERP">
+<meta name="description" content="IBY ERP: KOBİ'ler için yerli ERP programı. Stok takip, depo yönetimi, lojistik ve sevkiyat, üretim (MRP), bakım, satış, satınalma, dış ticaret, finans ve e-belge tek programda. Windows için 30 gün ücretsiz deneme.">
+<meta name="keywords" content="ERP programı, ERP yazılımı, depo programı, stok programı, stok takip programı, depo yönetim programı, lojistik programı, sevkiyat programı, irsaliye programı, üretim takip programı, MRP programı, muhasebe programı, ön muhasebe, KOBİ ERP, yerli ERP, Türkçe ERP, ithalat programı, ihracat programı, dış ticaret programı">
 <meta name="author" content="IBY Yazılım ve Danışmanlık">
 <meta name="theme-color" content="#1F4E79">
 <link rel="canonical" href="https://ibyerp.com/">
@@ -156,6 +156,17 @@
   details p { margin-top: 10px; color: var(--gri); font-size: 15px; }
 
 
+  /* Dış ticaret */
+  .dt-giris { max-width: 860px; margin: 0 auto 34px; text-align: center; }
+  .dt-giris p { color: var(--gri); font-size: 17px; }
+  .dt-iki { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-bottom: 34px; }
+  .dt-iki .kart:hover { transform: none; }
+  .dt-iki h3 { margin-bottom: 14px; }
+  .galeri.dt { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .galeri.dt img { aspect-ratio: 1366 / 705; object-fit: cover; object-position: top left; }
+  .dt-not { margin-top: 18px; text-align: center; color: var(--gri); font-size: 14.5px; }
+  @media (max-width: 760px) { .dt-iki, .galeri.dt { grid-template-columns: minmax(0, 1fr); } }
+
   /* Mobil tanıtım */
   .mobil-bolum { background: radial-gradient(ellipse at 75% 50%, #2a5f8f 0%, var(--koyu) 70%); color: #fff; }
   .mobil-bolum .kap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 48px; align-items: center; }
@@ -286,6 +297,7 @@
       <a href="#moduller">Modüller</a>
       <a href="#depo">Depo</a>
       <a href="#fason">Fason</a>
+      <a href="#disticaret">Dış Ticaret</a>
       <a href="#videolar">Videolar</a>
       <a href="#paketler">Paketler</a>
       <a href="/mobil/">📱 Mobil</a>
@@ -316,8 +328,8 @@
 <div class="serit">
   <div class="kap">
     <div><b>30 gün</b><span>ücretsiz deneme</span></div>
-    <div><b>21 modül</b><span>tek veritabanında</span></div>
-      <div><b>370+ güncelleme</b><span>program içinden gelir</span></div>
+    <div><b>22 modül</b><span>tek veritabanında</span></div>
+      <div><b>420+ güncelleme</b><span>program içinden gelir</span></div>
     <div><b>%100 Türkçe</b><span>yerli destek</span></div>
     <div id="indirme" hidden><b id="indirme-sayi"></b><span>kez indirildi</span></div>
   </div>
@@ -338,7 +350,7 @@
       <div class="kart"><div class="ikon">💰</div><h3>Finans ve Muhasebe</h3><p>Belgeden otomatik yevmiye, mizan, bilanço, KDV; cari, kasa, banka, çek/senet, döviz, müşavire aktarım.</p></div>
     </div>
     <div class="ekler">
-      <span>🏛 e-Fatura / e-İrsaliye</span><span>🤝 CRM</span><span>🔧 Servis ve Garanti</span><span>✅ Kalite</span><span>🛠 Bakım</span><span>🎨 Fason Takibi</span>
+      <span>🏛 e-Fatura / e-İrsaliye</span><span>🤝 CRM</span><span>🔧 Servis ve Garanti</span><span>✅ Kalite</span><span>🛠 Bakım</span><span>🎨 Fason Takibi</span><span>🌍 Dış Ticaret</span>
         <span>👔 İK ve Bordro</span><span>📋 Proje Yönetimi</span><span>📊 Rapor Tasarlayıcı</span>
         <span>✏️ Kullanıcı Tanımlı Alanlar</span><span>✔ Onay Süreçleri</span><span>💾 Otomatik Yedek</span>
         <span>📜 Değişiklik Geçmişi</span><span>🏢 Çok Şirket</span><span>🔐 Kullanıcı Yetkileri</span>
@@ -411,6 +423,42 @@
           <div><b>İşçilik faturası</b><span>Siparişle karşılaştırılır; fiyat farkı uyarısı.</span></div>
           <div><b>Maliyet</b><span>İşçilik ürün maliyetine eklenir; muhasebe kendiliğinden.</span></div>
         </div>
+      </div>
+    </section>
+
+    <section id="disticaret" class="fason-bolum ekranlar-bolum">
+      <div class="kap">
+        <div class="dt-giris">
+          <div class="rozet">Yeni · Dış Ticaret</div>
+          <h2>İthalat ve ihracat, dosya dosya</h2>
+          <p>Her ithalat ve ihracat kendi dosyasında izlenir. Mal yine depodan girer, depodan çıkar; dosya siparişi, mal kabulü,
+             sevkiyatı, faturayı, masrafı ve parayı bir araya getirir.</p>
+        </div>
+        <div class="dt-iki">
+          <div class="kart"><h3>🌍 İthalat</h3>
+            <ul class="tik">
+              <li>Navlun, sigorta, gümrük vergisi ve müşavirlik ürün maliyetine dağıtılır</li>
+              <li>Yurt dışı avans, yoldaki mal ve parti parti gelen mal takibi</li>
+              <li>Konteyner, tahmini varış ve ücretsiz süre: ardiye işlemeden uyarır</li>
+              <li>Dövizli tahmini masraf; malın maliyetini gelmeden görürsünüz</li>
+              <li>Gümrük vergisi ve KDV'si muhasebeye ve KDV raporuna kendiliğinden</li>
+            </ul></div>
+          <div class="kart"><h3>🚢 İhracat</h3>
+            <ul class="tik">
+              <li>İngilizce Proforma, Commercial Invoice, Packing List ve yükleme talimatı</li>
+              <li>İhracat bedeli takibi: gelen, kesilen, kalan ve son gün</li>
+              <li>Akreditif süreleri ve evrak listesi</li>
+              <li>KDV'siz ihracat faturası ve beyanname için ihracat listesi</li>
+              <li>Dosya kârlılığı: satış, maliyet, navlun ve masraflar tek tabloda</li>
+            </ul></div>
+        </div>
+        <div class="galeri dt">
+          <figure data-buyuk="img/ekran/ithalat.jpg"><img src="img/ekran/ithalat-k.jpg" alt="IBY ERP ithalat dosyaları: masraf dağıtımı, varış ve ardiye takibi" width="800" height="413" loading="lazy"><figcaption>İthalat Dosyaları — masraf dağıtımı ve aşama</figcaption></figure>
+          <figure data-buyuk="img/ekran/ithalat-liman.jpg"><img src="img/ekran/ithalat-liman-k.jpg" alt="IBY ERP ithalat masrafları: dövizli tahmin, konteynerin ücretsiz süresi" width="800" height="413" loading="lazy"><figcaption>Limandaki konteyner ve dövizli tahmini masraf</figcaption></figure>
+          <figure data-buyuk="img/ekran/ihracat.jpg"><img src="img/ekran/ihracat-k.jpg" alt="IBY ERP ihracat dosyaları: ihracat bedeli takibi" width="800" height="413" loading="lazy"><figcaption>İhracat Dosyaları — bedel takibi</figcaption></figure>
+          <figure data-buyuk="img/ekran/commercial-invoice.jpg"><img src="img/ekran/commercial-invoice-k.jpg" alt="IBY ERP İngilizce ticari fatura (Commercial Invoice)" width="800" height="413" loading="lazy"><figcaption>İngilizce Commercial Invoice</figcaption></figure>
+        </div>
+        <p class="dt-not">Ekranlar programla gelen örnek fabrikadan; firmalar ve belgeler örnektir. Büyütmek için tıklayın.</p>
       </div>
     </section>
 
@@ -491,7 +539,7 @@
         </div>
         <div class="neden">
           <div class="kart"><b>%100</b><h3>Türkiye'ye göre</h3><p>e-Fatura ve e-İrsaliye, KDV ve mahsup, tek düzen hesap planı, bordro ve MUHSGK programın içinde.</p></div>
-          <div class="kart"><b>370+</b><h3>Sürekli gelişiyor</h3><p>Bugüne kadar 370'ten fazla güncelleme; her biri 1.000'den fazla otomatik testten geçer, program içinden tek tıkla gelir.</p></div>
+          <div class="kart"><b>420+</b><h3>Sürekli gelişiyor</h3><p>Bugüne kadar 420'den fazla güncelleme; her biri 1.000'den fazla otomatik testten geçer, program içinden tek tıkla gelir.</p></div>
           <div class="kart"><b>1:1</b><h3>Anahtar teslim</h3><p>Kurulum, veri aktarımı ve kullanıcı eğitimini şirketinizde yapıyoruz; canlıya geçene kadar yanınızdayız.</p></div>
           <div class="kart"><b>🔐</b><h3>Verileriniz sizde</h3><p>Kendi sunucunuzda çalışır; otomatik günlük yedek, değişiklik geçmişi ve kullanıcı yetkileri.</p></div>
         </div>
@@ -652,6 +700,10 @@
           fason irsaliyesi ve fason etiketiyle fasoncunun deposuna gönderilir; dönüşte kalite ölçülür, fire ve parti
           izlenir, işçilik faturası ürün maliyetine yansır. Fasoncu ekstresi ve performans raporu hazırdır. Otomotiv yan
           sanayinin yanı sıra tekstil (dikim, baskı, yıkama) gibi işlerde de kullanılır.</p></details>
+        <details><summary>İthalat ve ihracat takibi var mı?</summary><p>Evet. İthalat dosyasında avans, yoldaki mal, navlun, gümrük
+          vergisi ve diğer masraflar izlenir, ürün maliyetine dağıtılır. İhracat dosyasında İngilizce belgeler hazırlanır, akreditif ve
+          ihracat bedeli takip edilir. İhracat faturasının e-Fatura olarak gönderimi şimdilik entegratörünüzün portalından
+          yapılır.</p></details>
         <details><summary>Verilerim nerede durur, yedek alınıyor mu?</summary><p>Verileriniz kendi sunucunuzdaki veritabanında
           durur. Program her gün otomatik yedek alır (klasör, saat ve kaç gün saklanacağı ayarlanır); istediğiniz an
           'Şimdi Yedekle' ile elle de yedeklenir. Kim neyi ne zaman değiştirdi, değişiklik geçmişinde görünür.</p></details>
